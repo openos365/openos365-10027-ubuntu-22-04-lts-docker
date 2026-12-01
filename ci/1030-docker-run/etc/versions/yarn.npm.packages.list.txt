@@ -1419,7 +1419,7 @@ yarn list v1.22.22
 │  ├─ @posthog/types@^1.427.2
 │  ├─ dompurify@^3.4.18
 │  └─ preact@^10.29.3
-├─ @posthog/core@1.69.5
+├─ @posthog/core@1.69.6
 │  └─ @posthog/types@^1.428.0
 ├─ @posthog/types@1.428.0
 ├─ @qixian.cs/path-to-regexp@6.1.0
