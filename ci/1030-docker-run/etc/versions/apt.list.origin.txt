@@ -14246,8 +14246,8 @@ icont/jammy 9.4.3-7ubuntu1 amd64
 icontool/jammy 0.1.0-0ubuntu2 all
 iconx/jammy 9.4.3-7ubuntu1 amd64
 icoutils/jammy 0.32.3-4 amd64
-icu-devtools/jammy-security 70.1-2ubuntu1.1 amd64
-icu-doc/jammy-security 70.1-2ubuntu1.1 all
+icu-devtools/jammy-updates,jammy-security 70.1-2ubuntu1.1 amd64
+icu-doc/jammy-updates,jammy-security 70.1-2ubuntu1.1 all
 iczech/jammy 20040229-5.3 amd64
 id-utils/jammy 4.6.28-20200521ss15dab amd64
 id3/jammy 1.1.2-3 amd64
@@ -28384,12 +28384,12 @@ libicsharpcode-nrefactory-csharp5.0-cil/jammy 5.3.0+20130718.73b6d0f-4.1 all
 libicsharpcode-nrefactory-ikvm5.0-cil/jammy 5.3.0+20130718.73b6d0f-4.1 all
 libicsharpcode-nrefactory-xml5.0-cil/jammy 5.3.0+20130718.73b6d0f-4.1 all
 libicsharpcode-nrefactory5.0-cil/jammy 5.3.0+20130718.73b6d0f-4.1 all
-libicu-dev/jammy-security 70.1-2ubuntu1.1 amd64
+libicu-dev/jammy-updates,jammy-security 70.1-2ubuntu1.1 amd64
 libicu-le-hb-dev/jammy 1.0.3+git180724-3ubuntu1 amd64
 libicu-le-hb0/jammy 1.0.3+git180724-3ubuntu1 amd64
 libicu4j-4.4-java/jammy 4.4.2.2-4 all
 libicu4j-java/jammy 68.2-2 all
-libicu70/jammy-security,now 70.1-2ubuntu1.1 amd64 [installed,automatic]
+libicu70/jammy-updates,jammy-security,now 70.1-2ubuntu1.1 amd64 [installed,automatic]
 libid3-3.8.3-dev/jammy 3.8.3-16.3 amd64
 libid3-3.8.3v5/jammy 3.8.3-16.3 amd64
 libid3-doc/jammy 3.8.3-16.3 all
@@ -39234,10 +39234,10 @@ libskstream-0.3-dev/jammy 0.3.9-4build1 amd64
 libskypat-dev/jammy 3.1.1-5 amd64
 libskypat3/jammy 3.1.1-5 amd64
 libsl0-heimdal/jammy 7.7.0+dfsg-3ubuntu1 amd64
-libslang2-dev/jammy-security 2.3.2-5ubuntu0.1 amd64
-libslang2-modules/jammy-security 2.3.2-5ubuntu0.1 amd64
-libslang2-pic/jammy-security 2.3.2-5ubuntu0.1 amd64
-libslang2/jammy-security 2.3.2-5ubuntu0.1 amd64
+libslang2-dev/jammy-updates,jammy-security 2.3.2-5ubuntu0.1 amd64
+libslang2-modules/jammy-updates,jammy-security 2.3.2-5ubuntu0.1 amd64
+libslang2-pic/jammy-updates,jammy-security 2.3.2-5ubuntu0.1 amd64
+libslang2/jammy-updates,jammy-security 2.3.2-5ubuntu0.1 amd64
 libsleef-dev/jammy 3.5.1-1 amd64
 libsleef3/jammy 3.5.1-1 amd64
 libslepc-complex-dev/jammy 3.15.2+dfsg1-2 all
@@ -117146,7 +117146,7 @@ slowhttptest/jammy 1.8.2-1build1 amd64
 slrn/jammy 1.0.3+dfsg-6 amd64
 slrnface/jammy 2.1.1-7build1 amd64
 slrnpull/jammy 1.0.3+dfsg-6 amd64
-slsh/jammy-security 2.3.2-5ubuntu0.1 amd64
+slsh/jammy-updates,jammy-security 2.3.2-5ubuntu0.1 amd64
 slt/jammy 0.0.git20140301-6build2 amd64
 sludge-compiler/jammy 2.2.2-3build3 amd64
 sludge-devkit/jammy 2.2.2-3build3 amd64
