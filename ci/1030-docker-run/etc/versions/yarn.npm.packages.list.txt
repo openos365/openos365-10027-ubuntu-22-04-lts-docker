@@ -3897,7 +3897,7 @@ yarn list v1.22.22
 ├─ @types/parse-json@4.0.2
 ├─ @types/path-to-regexp@1.7.0
 │  ├─ path-to-regexp@*
-│  └─ path-to-regexp@9.0.0
+│  └─ path-to-regexp@9.0.1
 ├─ @types/prop-types@15.7.15
 ├─ @types/q@1.5.8
 ├─ @types/react-redux@7.1.35
@@ -9139,9 +9139,9 @@ yarn list v1.22.22
 ├─ postgres-date@1.0.7
 ├─ postgres-interval@1.2.0
 │  └─ xtend@^4.0.0
-├─ posthog-js@1.457.10
+├─ posthog-js@1.457.11
 │  ├─ @posthog/browser-common@^0.15.5
-│  ├─ @posthog/core@^1.71.3
+│  ├─ @posthog/core@^1.71.5
 │  ├─ @posthog/types@^1.428.1
 │  ├─ core-js@^3.49.0
 │  ├─ core-js@3.51.0
