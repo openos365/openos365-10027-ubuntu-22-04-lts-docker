@@ -1415,10 +1415,10 @@ yarn list v1.22.22
 ├─ @panva/hkdf@1.2.1
 ├─ @pkgjs/parseargs@0.11.0
 ├─ @popperjs/core@2.11.8
-├─ @posthog/browser-common@0.15.5
-│  ├─ @posthog/core@^1.71.1
+├─ @posthog/browser-common@0.15.6
+│  ├─ @posthog/core@^1.71.5
 │  ├─ @posthog/types@^1.428.1
-│  ├─ dompurify@^3.4.18
+│  ├─ dompurify@^3.5.0
 │  ├─ fflate@^0.4.8
 │  └─ preact@^10.29.3
 ├─ @posthog/core@1.71.5
@@ -3885,7 +3885,7 @@ yarn list v1.22.22
 ├─ @types/lodash@4.17.28
 ├─ @types/minimatch@6.0.0
 │  ├─ balanced-match@4.0.4
-│  ├─ brace-expansion@5.1.2
+│  ├─ brace-expansion@5.1.4
 │  │  └─ balanced-match@^4.0.2
 │  ├─ minimatch@*
 │  └─ minimatch@11.0.10
@@ -9139,13 +9139,13 @@ yarn list v1.22.22
 ├─ postgres-date@1.0.7
 ├─ postgres-interval@1.2.0
 │  └─ xtend@^4.0.0
-├─ posthog-js@1.457.11
-│  ├─ @posthog/browser-common@^0.15.5
+├─ posthog-js@1.457.12
+│  ├─ @posthog/browser-common@^0.15.6
 │  ├─ @posthog/core@^1.71.5
 │  ├─ @posthog/types@^1.428.1
 │  ├─ core-js@^3.49.0
 │  ├─ core-js@3.51.0
-│  ├─ dompurify@^3.4.18
+│  ├─ dompurify@^3.5.0
 │  ├─ fflate@^0.4.8
 │  ├─ preact@^10.29.3
 │  ├─ query-selector-shadow-dom@^1.0.1
