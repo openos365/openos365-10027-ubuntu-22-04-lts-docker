@@ -3839,9 +3839,9 @@ yarn list v1.22.22
 │  └─ semver@6.3.2
 ├─ @swc/helpers@0.4.11
 │  └─ tslib@^2.4.0
-├─ @tanstack/react-virtual@3.14.32
-│  └─ @tanstack/virtual-core@3.19.17
-├─ @tanstack/virtual-core@3.19.17
+├─ @tanstack/react-virtual@3.14.33
+│  └─ @tanstack/virtual-core@3.19.18
+├─ @tanstack/virtual-core@3.19.18
 ├─ @tokenizer/token@0.3.0
 ├─ @tootallnate/once@1.1.2
 ├─ @types/babel__core@7.20.5
@@ -8453,7 +8453,7 @@ yarn list v1.22.22
 │  ├─ rimraf@^2.6.1
 │  ├─ semver@^5.3.0
 │  └─ tar@^4
-├─ node-releases@2.0.67
+├─ node-releases@2.0.68
 ├─ node-schedule@2.1.2
 │  ├─ cron-parser@^4.2.0
 │  ├─ long-timeout@0.1.1
@@ -9138,7 +9138,7 @@ yarn list v1.22.22
 ├─ postgres-date@1.0.7
 ├─ postgres-interval@1.2.0
 │  └─ xtend@^4.0.0
-├─ posthog-js@1.458.0
+├─ posthog-js@1.458.1
 │  ├─ @posthog/browser-common@^0.16.0
 │  ├─ @posthog/core@^1.72.0
 │  ├─ @posthog/types@^1.428.1
