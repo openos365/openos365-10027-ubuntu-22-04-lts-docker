@@ -303,13 +303,13 @@ yarn list v1.22.22
 │  │  └─ yallist@^3.0.2
 │  ├─ semver@^6.3.1
 │  └─ semver@6.3.2
-├─ @babel/helper-create-class-features-plugin@7.29.17
+├─ @babel/helper-create-class-features-plugin@7.29.18
 │  ├─ @babel/helper-annotate-as-pure@^7.29.17
-│  ├─ @babel/helper-member-expression-to-functions@^7.29.17
+│  ├─ @babel/helper-member-expression-to-functions@^7.29.18
 │  ├─ @babel/helper-optimise-call-expression@^7.29.17
 │  ├─ @babel/helper-replace-supers@^7.29.17
 │  ├─ @babel/helper-skip-transparent-expression-wrappers@^7.29.17
-│  ├─ @babel/traverse@^7.29.17
+│  ├─ @babel/traverse@^7.29.18
 │  ├─ semver@^6.3.1
 │  └─ semver@6.3.2
 ├─ @babel/helper-create-regexp-features-plugin@7.29.17
@@ -326,10 +326,10 @@ yarn list v1.22.22
 ├─ @babel/helper-environment-visitor@7.24.7
 │  └─ @babel/types@^7.24.7
 ├─ @babel/helper-globals@7.29.17
-├─ @babel/helper-member-expression-to-functions@7.29.17
+├─ @babel/helper-member-expression-to-functions@7.29.18
 │  ├─ @babel/helper-skip-transparent-expression-wrappers@^7.29.17
-│  ├─ @babel/traverse@^7.29.17
-│  └─ @babel/types@^7.29.17
+│  ├─ @babel/traverse@^7.29.18
+│  └─ @babel/types@^7.29.18
 ├─ @babel/helper-module-imports@7.29.17
 │  ├─ @babel/traverse@^7.29.17
 │  └─ @babel/types@^7.29.17
@@ -354,10 +354,10 @@ yarn list v1.22.22
 ├─ @babel/helper-string-parser@7.29.17
 ├─ @babel/helper-validator-identifier@7.29.17
 ├─ @babel/helper-validator-option@7.29.17
-├─ @babel/helper-wrap-function@7.29.17
+├─ @babel/helper-wrap-function@7.29.18
 │  ├─ @babel/template@^7.29.17
-│  ├─ @babel/traverse@^7.29.17
-│  └─ @babel/types@^7.29.17
+│  ├─ @babel/traverse@^7.29.18
+│  └─ @babel/types@^7.29.18
 ├─ @babel/helpers@7.29.17
 │  ├─ @babel/template@^7.29.17
 │  └─ @babel/types@^7.29.17
@@ -366,8 +366,8 @@ yarn list v1.22.22
 │  ├─ esutils@^2.0.2
 │  ├─ js-tokens@^3.0.0
 │  └─ js-tokens@3.0.2
-├─ @babel/parser@7.29.17
-│  └─ @babel/types@^7.29.17
+├─ @babel/parser@7.29.18
+│  └─ @babel/types@^7.29.18
 ├─ @babel/plugin-bugfix-firefox-class-in-computed-class-key@7.29.17
 │  ├─ @babel/helper-plugin-utils@^7.29.17
 │  └─ @babel/traverse@^7.29.17
@@ -474,17 +474,17 @@ yarn list v1.22.22
 │  └─ @babel/helper-plugin-utils@^7.18.6
 ├─ @babel/plugin-transform-arrow-functions@7.29.17
 │  └─ @babel/helper-plugin-utils@^7.29.17
-├─ @babel/plugin-transform-async-generator-functions@7.29.17
+├─ @babel/plugin-transform-async-generator-functions@7.29.18
 │  ├─ @babel/helper-plugin-utils@^7.29.17
 │  ├─ @babel/helper-remap-async-to-generator@^7.29.17
-│  └─ @babel/traverse@^7.29.17
+│  └─ @babel/traverse@^7.29.18
 ├─ @babel/plugin-transform-async-to-generator@7.29.17
 │  ├─ @babel/helper-module-imports@^7.29.17
 │  ├─ @babel/helper-plugin-utils@^7.29.17
 │  └─ @babel/helper-remap-async-to-generator@^7.29.17
 ├─ @babel/plugin-transform-block-scoped-functions@7.29.17
 │  └─ @babel/helper-plugin-utils@^7.29.17
-├─ @babel/plugin-transform-block-scoping@7.29.17
+├─ @babel/plugin-transform-block-scoping@7.29.18
 │  └─ @babel/helper-plugin-utils@^7.29.17
 ├─ @babel/plugin-transform-class-properties@7.29.17
 │  ├─ @babel/helper-create-class-features-plugin@^7.29.17
@@ -546,11 +546,11 @@ yarn list v1.22.22
 ├─ @babel/plugin-transform-modules-commonjs@7.29.17
 │  ├─ @babel/helper-module-transforms@^7.29.17
 │  └─ @babel/helper-plugin-utils@^7.29.17
-├─ @babel/plugin-transform-modules-systemjs@7.29.17
+├─ @babel/plugin-transform-modules-systemjs@7.29.18
 │  ├─ @babel/helper-module-transforms@^7.29.17
 │  ├─ @babel/helper-plugin-utils@^7.29.17
 │  ├─ @babel/helper-validator-identifier@^7.29.17
-│  └─ @babel/traverse@^7.29.17
+│  └─ @babel/traverse@^7.29.18
 ├─ @babel/plugin-transform-modules-umd@7.29.17
 │  ├─ @babel/helper-module-transforms@^7.29.17
 │  └─ @babel/helper-plugin-utils@^7.29.17
@@ -609,15 +609,15 @@ yarn list v1.22.22
 ├─ @babel/plugin-transform-react-pure-annotations@7.29.17
 │  ├─ @babel/helper-annotate-as-pure@^7.29.17
 │  └─ @babel/helper-plugin-utils@^7.29.17
-├─ @babel/plugin-transform-regenerator@7.29.17
+├─ @babel/plugin-transform-regenerator@7.29.18
 │  ├─ @babel/helper-plugin-utils@^7.29.17
-│  └─ @babel/traverse@^7.29.17
+│  └─ @babel/traverse@^7.29.18
 ├─ @babel/plugin-transform-regexp-modifiers@7.29.17
 │  ├─ @babel/helper-create-regexp-features-plugin@^7.29.17
 │  └─ @babel/helper-plugin-utils@^7.29.17
 ├─ @babel/plugin-transform-reserved-words@7.29.17
 │  └─ @babel/helper-plugin-utils@^7.29.17
-├─ @babel/plugin-transform-runtime@7.29.17
+├─ @babel/plugin-transform-runtime@7.29.18
 │  ├─ @babel/helper-module-imports@^7.29.17
 │  ├─ @babel/helper-plugin-utils@^7.29.17
 │  ├─ babel-plugin-polyfill-corejs2@^0.4.14
@@ -627,7 +627,7 @@ yarn list v1.22.22
 │  └─ semver@6.3.2
 ├─ @babel/plugin-transform-shorthand-properties@7.29.17
 │  └─ @babel/helper-plugin-utils@^7.29.17
-├─ @babel/plugin-transform-spread@7.29.17
+├─ @babel/plugin-transform-spread@7.29.18
 │  ├─ @babel/helper-plugin-utils@^7.29.17
 │  └─ @babel/helper-skip-transparent-expression-wrappers@^7.29.17
 ├─ @babel/plugin-transform-sticky-regex@7.29.17
@@ -636,9 +636,9 @@ yarn list v1.22.22
 │  └─ @babel/helper-plugin-utils@^7.29.17
 ├─ @babel/plugin-transform-typeof-symbol@7.29.17
 │  └─ @babel/helper-plugin-utils@^7.29.17
-├─ @babel/plugin-transform-typescript@7.29.17
+├─ @babel/plugin-transform-typescript@7.29.18
 │  ├─ @babel/helper-annotate-as-pure@^7.29.17
-│  ├─ @babel/helper-create-class-features-plugin@^7.29.17
+│  ├─ @babel/helper-create-class-features-plugin@^7.29.18
 │  ├─ @babel/helper-plugin-utils@^7.29.17
 │  ├─ @babel/helper-skip-transparent-expression-wrappers@^7.29.17
 │  └─ @babel/plugin-syntax-typescript@^7.29.17
@@ -758,15 +758,15 @@ yarn list v1.22.22
 │  ├─ @babel/code-frame@^7.29.17
 │  ├─ @babel/parser@^7.29.17
 │  └─ @babel/types@^7.29.17
-├─ @babel/traverse@7.29.17
+├─ @babel/traverse@7.29.18
 │  ├─ @babel/code-frame@^7.29.17
 │  ├─ @babel/generator@^7.29.17
 │  ├─ @babel/helper-globals@^7.29.17
-│  ├─ @babel/parser@^7.29.17
+│  ├─ @babel/parser@^7.29.18
 │  ├─ @babel/template@^7.29.17
-│  ├─ @babel/types@^7.29.17
+│  ├─ @babel/types@^7.29.18
 │  └─ debug@^4.3.1
-├─ @babel/types@7.29.17
+├─ @babel/types@7.29.18
 │  ├─ @babel/helper-string-parser@^7.29.17
 │  └─ @babel/helper-validator-identifier@^7.29.17
 ├─ @builder.io/react@1.1.54
@@ -1415,13 +1415,13 @@ yarn list v1.22.22
 ├─ @panva/hkdf@1.2.1
 ├─ @pkgjs/parseargs@0.11.0
 ├─ @popperjs/core@2.11.8
-├─ @posthog/browser-common@0.15.8
-│  ├─ @posthog/core@^1.71.5
+├─ @posthog/browser-common@0.16.0
+│  ├─ @posthog/core@^1.72.0
 │  ├─ @posthog/types@^1.428.1
 │  ├─ dompurify@^3.5.0
 │  ├─ fflate@^0.4.8
 │  └─ preact@^10.29.3
-├─ @posthog/core@1.71.5
+├─ @posthog/core@1.72.0
 │  └─ @posthog/types@^1.428.1
 ├─ @posthog/types@1.428.1
 ├─ @qixian.cs/path-to-regexp@6.1.0
@@ -3888,7 +3888,7 @@ yarn list v1.22.22
 │  ├─ brace-expansion@5.1.4
 │  │  └─ balanced-match@^4.0.2
 │  ├─ minimatch@*
-│  └─ minimatch@11.0.11
+│  └─ minimatch@11.0.12
 │     ├─ @isaacs/nonrecursive-glob-match@^1.1.0
 │     └─ brace-expansion@^5.0.12
 ├─ @types/ms@2.1.0
@@ -5570,7 +5570,7 @@ yarn list v1.22.22
 ├─ ee-first@1.1.1
 ├─ ejs@3.1.10
 │  └─ jake@^10.8.5
-├─ electron-to-chromium@1.5.502
+├─ electron-to-chromium@1.5.503
 ├─ elliptic@6.6.1
 │  ├─ bn.js@^4.11.9
 │  ├─ brorand@^1.1.0
@@ -6164,7 +6164,7 @@ yarn list v1.22.22
 │  ├─ semver@^5.6.0
 │  ├─ tapable@^1.0.0
 │  └─ worker-rpc@^0.1.0
-├─ form-data@4.0.6
+├─ form-data@4.0.7
 │  ├─ asynckit@^0.4.0
 │  ├─ combined-stream@^1.0.8
 │  ├─ es-set-tostringtag@^2.1.0
@@ -7238,7 +7238,7 @@ yarn list v1.22.22
 │  │  └─ source-map@~0.6.1
 │  ├─ estraverse@5.3.0
 │  ├─ form-data@^3.0.0
-│  ├─ form-data@3.0.5
+│  ├─ form-data@3.0.6
 │  │  ├─ asynckit@^0.4.0
 │  │  ├─ combined-stream@^1.0.8
 │  │  ├─ es-set-tostringtag@^2.1.0
@@ -9138,9 +9138,9 @@ yarn list v1.22.22
 ├─ postgres-date@1.0.7
 ├─ postgres-interval@1.2.0
 │  └─ xtend@^4.0.0
-├─ posthog-js@1.457.14
-│  ├─ @posthog/browser-common@^0.15.8
-│  ├─ @posthog/core@^1.71.5
+├─ posthog-js@1.458.0
+│  ├─ @posthog/browser-common@^0.16.0
+│  ├─ @posthog/core@^1.72.0
 │  ├─ @posthog/types@^1.428.1
 │  ├─ core-js@^3.49.0
 │  ├─ core-js@3.51.0
