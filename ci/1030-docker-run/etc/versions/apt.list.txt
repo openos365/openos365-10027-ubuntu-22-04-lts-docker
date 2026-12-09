@@ -3124,7 +3124,7 @@ code-saturne-data/jammy 6.0.2-2build1 all
 code-saturne-doc/jammy 6.0.2-2build1 all
 code-saturne-include/jammy 6.0.2-2build1 amd64
 code-saturne/jammy 6.0.2-2build1 amd64
-code-server/now 4.149.0 amd64 [installed,local]
+code-server/now 4.149.1 amd64 [installed,local]
 code2html/jammy 0.9.1-4.1 all
 codeblocks-common/jammy 20.03-3.1 all
 codeblocks-contrib/jammy 20.03-3.1 amd64
@@ -4627,7 +4627,6 @@ disulfinder/jammy 1.2.11-12 amd64
 dita-ot-doc/jammy 1.5.3+dfsg-1 all
 dita-ot/jammy 1.5.3+dfsg-1 all
 ditaa/jammy 0.10+ds1-1.2 all
-dive/now 0.13.1 amd64 [installed,local]
 divxcomp/jammy 0.1-9.1 all
 divxenc/jammy 1.6.4-0ubuntu1 all
 dizzy/jammy 0.3-3.1 all
@@ -9657,7 +9656,7 @@ gir1.2-gsound-1.0/jammy 1.0.3-2build1 amd64
 gir1.2-gspell-1/jammy 1.9.1-4 amd64
 gir1.2-gssdp-1.2/jammy 1.4.0.1-2build1 amd64
 gir1.2-gst-plugins-bad-1.0/jammy-updates,jammy-security 1.20.3-0ubuntu1.1 amd64
-gir1.2-gst-plugins-base-1.0/jammy-security 1.20.1-1ubuntu0.10 amd64
+gir1.2-gst-plugins-base-1.0/jammy-updates,jammy-security 1.20.1-1ubuntu0.10 amd64
 gir1.2-gst-rtsp-server-1.0/jammy 1.20.1-1 amd64
 gir1.2-gstreamer-1.0/jammy-updates,jammy-security 1.20.3-0ubuntu1.2 amd64
 gir1.2-gtd-1.0/jammy 3.28.1-6ubuntu1 amd64
@@ -9961,8 +9960,8 @@ glib-networking-services/jammy 2.72.0-1 amd64
 glib-networking-tests/jammy 2.72.0-1 amd64
 glib-networking/jammy 2.72.0-1 amd64
 glibc-doc-reference/jammy 2.35-0ubuntu1 all
-glibc-doc/jammy-security 2.35-0ubuntu3.19 all
-glibc-source/jammy-security 2.35-0ubuntu3.19 all
+glibc-doc/jammy-updates,jammy-security 2.35-0ubuntu3.19 all
+glibc-source/jammy-updates,jammy-security 2.35-0ubuntu3.19 all
 glibc-tools/jammy 0.0~git3.23fd2b9-0ubuntu1 amd64
 gliese/jammy 3.0.95-2 all
 glimpse/jammy 4.18.7-6 amd64
@@ -13321,14 +13320,14 @@ gst-omx-listcomponents/jammy 1.18.3-1 amd64
 gst123/jammy 0.3.5-2build1 amd64
 gstreamer-qapt/jammy 3.0.5-1ubuntu1 amd64
 gstreamer1.0-adapter-pulseeffects/jammy 4.8.4-1 amd64
-gstreamer1.0-alsa/jammy-security 1.20.1-1ubuntu0.10 amd64
+gstreamer1.0-alsa/jammy-updates,jammy-security 1.20.1-1ubuntu0.10 amd64
 gstreamer1.0-autogain-pulseeffects/jammy 4.8.4-1 amd64
 gstreamer1.0-clutter-3.0/jammy-updates 3.0.27-2ubuntu1 amd64
 gstreamer1.0-convolver-pulseeffects/jammy 4.8.4-1 amd64
 gstreamer1.0-crystalizer-pulseeffects/jammy 4.8.4-1 amd64
 gstreamer1.0-espeak/jammy 0.5.0-1 amd64
 gstreamer1.0-fdkaac/jammy 1.20.0-1 amd64
-gstreamer1.0-gl/jammy-security 1.20.1-1ubuntu0.10 amd64
+gstreamer1.0-gl/jammy-updates,jammy-security 1.20.1-1ubuntu0.10 amd64
 gstreamer1.0-gtk3/jammy-updates,jammy-security 1.20.3-0ubuntu1.12 amd64
 gstreamer1.0-libav/jammy-updates 1.20.3-0ubuntu1 amd64
 gstreamer1.0-nice/jammy 0.1.18-2 amd64
@@ -13340,8 +13339,8 @@ gstreamer1.0-packagekit/jammy-updates,jammy-security 1.2.5-2ubuntu3.1 amd64
 gstreamer1.0-pipewire/jammy-updates,jammy-security 0.3.48-1ubuntu3.2 amd64
 gstreamer1.0-plugins-bad-apps/jammy-updates,jammy-security 1.20.3-0ubuntu1.1 amd64
 gstreamer1.0-plugins-bad/jammy-updates,jammy-security 1.20.3-0ubuntu1.1 amd64
-gstreamer1.0-plugins-base-apps/jammy-security 1.20.1-1ubuntu0.10 amd64
-gstreamer1.0-plugins-base/jammy-security 1.20.1-1ubuntu0.10 amd64
+gstreamer1.0-plugins-base-apps/jammy-updates,jammy-security 1.20.1-1ubuntu0.10 amd64
+gstreamer1.0-plugins-base/jammy-updates,jammy-security 1.20.1-1ubuntu0.10 amd64
 gstreamer1.0-plugins-good/jammy-updates,jammy-security 1.20.3-0ubuntu1.12 amd64
 gstreamer1.0-plugins-rtp/jammy 1.14.4.1 amd64
 gstreamer1.0-plugins-ugly/jammy 1.20.1-1 amd64
@@ -13353,7 +13352,7 @@ gstreamer1.0-rtsp/jammy 1.20.1-1 amd64
 gstreamer1.0-tools/jammy-updates,jammy-security 1.20.3-0ubuntu1.2 amd64
 gstreamer1.0-vaapi/jammy-updates 1.20.1-1ubuntu1 amd64
 gstreamer1.0-wpe/jammy-updates,jammy-security 1.20.3-0ubuntu1.1 amd64
-gstreamer1.0-x/jammy-security 1.20.1-1ubuntu0.10 amd64
+gstreamer1.0-x/jammy-updates,jammy-security 1.20.1-1ubuntu0.10 amd64
 gsutil/jammy 3.1-4 all
 gt5/jammy 1.5.0~20111220+bzr29-4 all
 gtamsanalyzer.app/jammy 0.42-8 amd64
@@ -18657,11 +18656,11 @@ libc++abi1-15/jammy-updates,jammy-security 1:15.0.7-0ubuntu0.22.04.3 amd64
 libc++abi1/jammy 1:14.0-55~exp2 amd64
 libc-ares-dev/jammy-updates,jammy-security 1.18.1-1ubuntu0.22.04.4 amd64
 libc-ares2/jammy-updates,jammy-security 1.18.1-1ubuntu0.22.04.4 amd64
-libc-bin/jammy-security,now 2.35-0ubuntu3.19 amd64 [installed]
+libc-bin/jammy-updates,jammy-security,now 2.35-0ubuntu3.19 amd64 [installed]
 libc-client2007e-dev/jammy 8:2007f~dfsg-7build1 amd64
 libc-client2007e/jammy 8:2007f~dfsg-7build1 amd64
-libc-dev-bin/jammy-security,now 2.35-0ubuntu3.19 amd64 [installed,automatic]
-libc-devtools/jammy-security,now 2.35-0ubuntu3.19 amd64 [installed,automatic]
+libc-dev-bin/jammy-updates,jammy-security,now 2.35-0ubuntu3.19 amd64 [installed,automatic]
+libc-devtools/jammy-updates,jammy-security,now 2.35-0ubuntu3.19 amd64 [installed,automatic]
 libc-icap-mod-contentfiltering/jammy-updates,jammy-security 1:0.5.5-1ubuntu0.1 amd64
 libc-icap-mod-urlcheck/jammy-updates,jammy-security 1:0.5.5-1ubuntu0.1 amd64
 libc-icap-mod-virus-scan/jammy-updates,jammy-security 1:0.5.5-1ubuntu0.1 amd64
@@ -18688,7 +18687,7 @@ libc6-dbg-s390x-cross/jammy 2.35-0ubuntu1cross3 all
 libc6-dbg-sh4-cross/jammy 2.35-0ubuntu3cross4 all
 libc6-dbg-sparc64-cross/jammy 2.35-0ubuntu3cross4 all
 libc6-dbg-x32-cross/jammy 2.35-0ubuntu3cross4 all
-libc6-dbg/jammy-security 2.35-0ubuntu3.19 amd64
+libc6-dbg/jammy-updates,jammy-security 2.35-0ubuntu3.19 amd64
 libc6-dev-amd64-cross/jammy 2.35-0ubuntu1cross3 all
 libc6-dev-amd64-i386-cross/jammy 2.35-0ubuntu1cross3 all
 libc6-dev-amd64-x32-cross/jammy 2.35-0ubuntu3cross4 all
@@ -18699,7 +18698,7 @@ libc6-dev-hppa-cross/jammy 2.35-0ubuntu3cross4 all
 libc6-dev-i386-amd64-cross/jammy 2.35-0ubuntu1cross3 all
 libc6-dev-i386-cross/jammy 2.35-0ubuntu1cross3 all
 libc6-dev-i386-x32-cross/jammy 2.35-0ubuntu3cross4 all
-libc6-dev-i386/jammy-security 2.35-0ubuntu3.19 amd64
+libc6-dev-i386/jammy-updates,jammy-security 2.35-0ubuntu3.19 amd64
 libc6-dev-m68k-cross/jammy 2.35-0ubuntu3cross4 all
 libc6-dev-mips-cross/jammy 2.35-0ubuntu1cross1 all
 libc6-dev-mips32-mips64-cross/jammy 2.35-0ubuntu1cross1 all
@@ -18751,13 +18750,13 @@ libc6-dev-sparc64-cross/jammy 2.35-0ubuntu3cross4 all
 libc6-dev-x32-amd64-cross/jammy 2.35-0ubuntu1cross3 all
 libc6-dev-x32-cross/jammy 2.35-0ubuntu3cross4 all
 libc6-dev-x32-i386-cross/jammy 2.35-0ubuntu1cross3 all
-libc6-dev-x32/jammy-security 2.35-0ubuntu3.19 amd64
-libc6-dev/jammy-security,now 2.35-0ubuntu3.19 amd64 [installed,automatic]
+libc6-dev-x32/jammy-updates,jammy-security 2.35-0ubuntu3.19 amd64
+libc6-dev/jammy-updates,jammy-security,now 2.35-0ubuntu3.19 amd64 [installed,automatic]
 libc6-hppa-cross/jammy 2.35-0ubuntu3cross4 all
 libc6-i386-amd64-cross/jammy 2.35-0ubuntu1cross3 all
 libc6-i386-cross/jammy 2.35-0ubuntu1cross3 all
 libc6-i386-x32-cross/jammy 2.35-0ubuntu3cross4 all
-libc6-i386/jammy-security 2.35-0ubuntu3.19 amd64
+libc6-i386/jammy-updates,jammy-security 2.35-0ubuntu3.19 amd64
 libc6-m68k-cross/jammy 2.35-0ubuntu3cross4 all
 libc6-mips-cross/jammy 2.35-0ubuntu1cross1 all
 libc6-mips32-mips64-cross/jammy 2.35-0ubuntu1cross1 all
@@ -18800,7 +18799,7 @@ libc6-powerpc-ppc64-cross/jammy 2.35-0ubuntu3cross4 all
 libc6-ppc64-cross/jammy 2.35-0ubuntu3cross4 all
 libc6-ppc64-powerpc-cross/jammy 2.35-0ubuntu1cross3 all
 libc6-ppc64el-cross/jammy 2.35-0ubuntu1cross3 all
-libc6-prof/jammy-security 2.35-0ubuntu3.19 amd64
+libc6-prof/jammy-updates,jammy-security 2.35-0ubuntu3.19 amd64
 libc6-riscv64-cross/jammy 2.35-0ubuntu3cross4 all
 libc6-s390-s390x-cross/jammy 2.35-0ubuntu1cross3 all
 libc6-s390x-cross/jammy 2.35-0ubuntu1cross3 all
@@ -18810,11 +18809,11 @@ libc6-sparc64-cross/jammy 2.35-0ubuntu3cross4 all
 libc6-x32-amd64-cross/jammy 2.35-0ubuntu1cross3 all
 libc6-x32-cross/jammy 2.35-0ubuntu3cross4 all
 libc6-x32-i386-cross/jammy 2.35-0ubuntu1cross3 all
-libc6-x32/jammy-security 2.35-0ubuntu3.19 amd64
+libc6-x32/jammy-updates,jammy-security 2.35-0ubuntu3.19 amd64
 libc6.1-alpha-cross/jammy 2.35-0ubuntu3cross4 all
 libc6.1-dbg-alpha-cross/jammy 2.35-0ubuntu3cross4 all
 libc6.1-dev-alpha-cross/jammy 2.35-0ubuntu3cross4 all
-libc6/jammy-security,now 2.35-0ubuntu3.19 amd64 [installed]
+libc6/jammy-updates,jammy-security,now 2.35-0ubuntu3.19 amd64 [installed]
 libca-certs-ocaml-dev/jammy 0.2.2-2build2 amd64
 libca-certs-ocaml/jammy 0.2.2-2build2 amd64
 libca-dev/jammy 7.0.3.1-3 amd64
@@ -27578,14 +27577,14 @@ libgssglue1/jammy 0.4-3 amd64
 libgssrpc4/jammy-updates,jammy-security 1.19.2-2ubuntu0.12 amd64
 libgst-dev/jammy 3.2.5-1.3ubuntu1 amd64
 libgst7/jammy 3.2.5-1.3ubuntu1 amd64
-libgstreamer-gl1.0-0/jammy-security 1.20.1-1ubuntu0.10 amd64
+libgstreamer-gl1.0-0/jammy-updates,jammy-security 1.20.1-1ubuntu0.10 amd64
 libgstreamer-ocaml-dev/jammy 0.3.1-1build1 amd64
 libgstreamer-ocaml/jammy 0.3.1-1build1 amd64
 libgstreamer-opencv1.0-0/jammy-updates,jammy-security 1.20.3-0ubuntu1.1 amd64
 libgstreamer-plugins-bad1.0-0/jammy-updates,jammy-security 1.20.3-0ubuntu1.1 amd64
 libgstreamer-plugins-bad1.0-dev/jammy-updates,jammy-security 1.20.3-0ubuntu1.1 amd64
-libgstreamer-plugins-base1.0-0/jammy-security 1.20.1-1ubuntu0.10 amd64
-libgstreamer-plugins-base1.0-dev/jammy-security 1.20.1-1ubuntu0.10 amd64
+libgstreamer-plugins-base1.0-0/jammy-updates,jammy-security 1.20.1-1ubuntu0.10 amd64
+libgstreamer-plugins-base1.0-dev/jammy-updates,jammy-security 1.20.1-1ubuntu0.10 amd64
 libgstreamer-plugins-good1.0-0/jammy-updates,jammy-security 1.20.3-0ubuntu1.12 amd64
 libgstreamer-plugins-good1.0-dev/jammy-updates,jammy-security 1.20.3-0ubuntu1.12 amd64
 libgstreamer1.0-0/jammy-updates,jammy-security 1.20.3-0ubuntu1.2 amd64
@@ -35547,8 +35546,8 @@ libpoppler-qt5-dev/jammy-updates,jammy-security 22.02.0-2ubuntu0.15 amd64
 libpoppler118/jammy-updates,jammy-security 22.02.0-2ubuntu0.15 amd64
 libpopplerkit-dev/jammy 0.0.20051227svn-8.2 amd64
 libpopplerkit0/jammy 0.0.20051227svn-8.2 amd64
-libpopt-dev/jammy 1.18-3build1 amd64
-libpopt0/jammy,now 1.18-3build1 amd64 [installed,automatic]
+libpopt-dev/jammy-security 1.18-3ubuntu0.22.04.1 amd64
+libpopt0/jammy-security,now 1.18-3ubuntu0.22.04.1 amd64 [installed,automatic]
 libportal-dev/jammy 0.6-2 amd64
 libportal-doc/jammy 0.6-2 all
 libportal-gtk3-1/jammy 0.6-2 amd64
@@ -99781,8 +99780,8 @@ local-apt-repository/jammy 0.6+nmu1 all
 localechooser-data/jammy 2.89ubuntu3 all
 localehelper/jammy 0.1.4-3 all
 localepurge/jammy 0.7.3.10 all
-locales-all/jammy-security 2.35-0ubuntu3.19 amd64
-locales/jammy-security,now 2.35-0ubuntu3.19 all [installed]
+locales-all/jammy-updates,jammy-security 2.35-0ubuntu3.19 amd64
+locales/jammy-updates,jammy-security,now 2.35-0ubuntu3.19 all [installed]
 localslackirc/jammy 1.14-1 all
 locate/jammy 4.8.0-1ubuntu3 amd64
 lockfile-progs/jammy 0.1.19build1 amd64
@@ -103853,7 +103852,7 @@ nsca-client/jammy 2.10.1-1 amd64
 nsca-ng-client/jammy 1.6-4build1 amd64
 nsca-ng-server/jammy 1.6-4build1 amd64
 nsca/jammy 2.10.1-1 amd64
-nscd/jammy-security 2.35-0ubuntu3.19 amd64
+nscd/jammy-updates,jammy-security 2.35-0ubuntu3.19 amd64
 nsd/jammy 4.3.9-1 amd64
 nsf-dev/jammy 2.3.0-1 amd64
 nsf-shells/jammy 2.3.0-1 all
