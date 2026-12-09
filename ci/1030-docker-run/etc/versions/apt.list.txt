@@ -35547,8 +35547,8 @@ libpoppler-qt5-dev/jammy-updates,jammy-security 22.02.0-2ubuntu0.15 amd64
 libpoppler118/jammy-updates,jammy-security 22.02.0-2ubuntu0.15 amd64
 libpopplerkit-dev/jammy 0.0.20051227svn-8.2 amd64
 libpopplerkit0/jammy 0.0.20051227svn-8.2 amd64
-libpopt-dev/jammy-security 1.18-3ubuntu0.22.04.1 amd64
-libpopt0/jammy-security,now 1.18-3ubuntu0.22.04.1 amd64 [installed,automatic]
+libpopt-dev/jammy-updates,jammy-security 1.18-3ubuntu0.22.04.1 amd64
+libpopt0/jammy-updates,jammy-security,now 1.18-3ubuntu0.22.04.1 amd64 [installed,automatic]
 libportal-dev/jammy 0.6-2 amd64
 libportal-doc/jammy 0.6-2 all
 libportal-gtk3-1/jammy 0.6-2 amd64
