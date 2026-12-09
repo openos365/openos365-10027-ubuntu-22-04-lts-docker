@@ -3971,13 +3971,13 @@ dblatex/jammy 0.3.12py3-1 all
 dbmix/jammy 0.9.8-8 amd64
 dbskkd-cdb/jammy 1:3.00-5 amd64
 dbtoepub/jammy 0+svn9904-4 all
-dbus-1-doc/jammy-updates,jammy-security 1.12.20-2ubuntu4.2 all
+dbus-1-doc/jammy-security 1.12.20-2ubuntu4.3 all
 dbus-broker/jammy 29-4build1 amd64
 dbus-test-runner/jammy 16.10.0~bzr100+repack1-4.1 amd64
-dbus-tests/jammy-updates,jammy-security 1.12.20-2ubuntu4.2 amd64
-dbus-user-session/jammy-updates,jammy-security,now 1.12.20-2ubuntu4.2 amd64 [installed,automatic]
-dbus-x11/jammy-updates,jammy-security 1.12.20-2ubuntu4.2 amd64
-dbus/jammy-updates,jammy-security,now 1.12.20-2ubuntu4.2 amd64 [installed,automatic]
+dbus-tests/jammy-security 1.12.20-2ubuntu4.3 amd64
+dbus-user-session/jammy-security 1.12.20-2ubuntu4.3 amd64 [upgradable from: 1.12.20-2ubuntu4.2]
+dbus-x11/jammy-security 1.12.20-2ubuntu4.3 amd64
+dbus/jammy-security 1.12.20-2ubuntu4.3 amd64 [upgradable from: 1.12.20-2ubuntu4.2]
 dbview/jammy 1.0.4-4 amd64
 dc3dd/jammy 7.2.646-5 amd64
 dc/jammy 1.07.1-3build1 amd64
@@ -20682,8 +20682,8 @@ libdbix-simple-perl/jammy 1.37-1 all
 libdbix-xml-rdb-perl/jammy 0.05-12.1 all
 libdbix-xmlmessage-perl/jammy 0.05-10.1 all
 libdbm-deep-perl/jammy 2.0016-1 all
-libdbus-1-3/jammy-updates,jammy-security,now 1.12.20-2ubuntu4.2 amd64 [installed,automatic]
-libdbus-1-dev/jammy-updates,jammy-security 1.12.20-2ubuntu4.2 amd64
+libdbus-1-3/jammy-security 1.12.20-2ubuntu4.3 amd64 [upgradable from: 1.12.20-2ubuntu4.2]
+libdbus-1-dev/jammy-security 1.12.20-2ubuntu4.3 amd64
 libdbus-c++-1-0v5/jammy 0.9.0-8.2 amd64
 libdbus-c++-bin/jammy 0.9.0-8.2 amd64
 libdbus-c++-dbg/jammy 0.9.0-8.2 amd64
