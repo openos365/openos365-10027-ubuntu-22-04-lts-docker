@@ -7213,7 +7213,7 @@ yarn list v1.22.22
 │  │  └─ acorn@7.4.1
 │  ├─ acorn-walk@7.2.0
 │  ├─ acorn@^8.2.4
-│  ├─ acorn@8.19.0
+│  ├─ acorn@8.19.1
 │  ├─ cssom@^0.4.4
 │  ├─ cssom@0.4.4
 │  ├─ cssstyle@^2.3.0
@@ -11383,7 +11383,7 @@ yarn list v1.22.22
 │  ├─ acorn-walk@8.3.5
 │  │  └─ acorn@^8.11.0
 │  ├─ acorn@^8.15.0
-│  └─ acorn@8.19.0
+│  └─ acorn@8.19.1
 ├─ void-elements@3.1.0
 ├─ vue-template-compiler@2.7.16
 │  ├─ de-indent@^1.0.2
