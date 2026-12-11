@@ -1415,15 +1415,15 @@ yarn list v1.22.22
 ├─ @panva/hkdf@1.2.1
 ├─ @pkgjs/parseargs@0.11.0
 ├─ @popperjs/core@2.11.8
-├─ @posthog/browser-common@0.16.1
-│  ├─ @posthog/core@^1.72.1
-│  ├─ @posthog/types@^1.428.1
+├─ @posthog/browser-common@0.16.4
+│  ├─ @posthog/core@^1.73.0
+│  ├─ @posthog/types@^1.428.2
 │  ├─ dompurify@^3.5.0
 │  ├─ fflate@^0.4.8
 │  └─ preact@^10.29.3
-├─ @posthog/core@1.72.1
+├─ @posthog/core@1.73.0
 │  └─ @posthog/types@^1.428.1
-├─ @posthog/types@1.428.1
+├─ @posthog/types@1.428.2
 ├─ @qixian.cs/path-to-regexp@6.1.0
 ├─ @rc-component/portal@1.1.2
 │  ├─ @babel/runtime@^7.18.0
@@ -3839,9 +3839,9 @@ yarn list v1.22.22
 │  └─ semver@6.3.2
 ├─ @swc/helpers@0.4.11
 │  └─ tslib@^2.4.0
-├─ @tanstack/react-virtual@3.14.33
-│  └─ @tanstack/virtual-core@3.19.18
-├─ @tanstack/virtual-core@3.19.18
+├─ @tanstack/react-virtual@3.14.34
+│  └─ @tanstack/virtual-core@3.20.0
+├─ @tanstack/virtual-core@3.20.0
 ├─ @tokenizer/token@0.3.0
 ├─ @tootallnate/once@1.1.2
 ├─ @types/babel__core@7.20.5
@@ -3850,7 +3850,7 @@ yarn list v1.22.22
 │  ├─ @types/babel__generator@*
 │  ├─ @types/babel__template@*
 │  └─ @types/babel__traverse@*
-├─ @types/babel__generator@7.27.0
+├─ @types/babel__generator@7.27.1
 │  └─ @babel/types@^7.0.0
 ├─ @types/babel__template@7.4.4
 │  ├─ @babel/parser@^7.1.0
@@ -3892,7 +3892,7 @@ yarn list v1.22.22
 │     ├─ @isaacs/nonrecursive-glob-match@^1.1.0
 │     └─ brace-expansion@^5.0.12
 ├─ @types/ms@2.1.0
-├─ @types/node@26.6.11
+├─ @types/node@26.6.12
 │  └─ undici-types@~8.9.0
 ├─ @types/parse-json@4.0.2
 ├─ @types/path-to-regexp@1.7.0
@@ -5500,7 +5500,7 @@ yarn list v1.22.22
 │  ├─ esutils@^2.0.2
 │  └─ isarray@^1.0.0
 ├─ doctypes@1.1.0
-├─ docxtemplater@3.71.1
+├─ docxtemplater@3.71.2
 │  └─ @xmldom/xmldom@^0.9.12
 ├─ dom-align@1.12.4
 ├─ dom-converter@0.2.0
@@ -5570,7 +5570,7 @@ yarn list v1.22.22
 ├─ ee-first@1.1.1
 ├─ ejs@3.1.10
 │  └─ jake@^10.8.5
-├─ electron-to-chromium@1.5.505
+├─ electron-to-chromium@1.5.506
 ├─ elliptic@6.6.1
 │  ├─ bn.js@^4.11.9
 │  ├─ brorand@^1.1.0
@@ -8453,7 +8453,7 @@ yarn list v1.22.22
 │  ├─ rimraf@^2.6.1
 │  ├─ semver@^5.3.0
 │  └─ tar@^4
-├─ node-releases@2.0.68
+├─ node-releases@2.0.69
 ├─ node-schedule@2.1.2
 │  ├─ cron-parser@^4.2.0
 │  ├─ long-timeout@0.1.1
@@ -9138,10 +9138,10 @@ yarn list v1.22.22
 ├─ postgres-date@1.0.7
 ├─ postgres-interval@1.2.0
 │  └─ xtend@^4.0.0
-├─ posthog-js@1.458.3
-│  ├─ @posthog/browser-common@^0.16.1
-│  ├─ @posthog/core@^1.72.1
-│  ├─ @posthog/types@^1.428.1
+├─ posthog-js@1.458.8
+│  ├─ @posthog/browser-common@^0.16.4
+│  ├─ @posthog/core@^1.73.0
+│  ├─ @posthog/types@^1.428.2
 │  ├─ core-js@^3.49.0
 │  ├─ core-js@3.51.0
 │  ├─ dompurify@^3.5.0
