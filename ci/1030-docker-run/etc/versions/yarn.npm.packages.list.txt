@@ -3888,7 +3888,7 @@ yarn list v1.22.22
 │  ├─ brace-expansion@5.1.4
 │  │  └─ balanced-match@^4.0.2
 │  ├─ minimatch@*
-│  └─ minimatch@11.0.12
+│  └─ minimatch@11.0.13
 │     ├─ @isaacs/nonrecursive-glob-match@^1.1.0
 │     └─ brace-expansion@^5.0.12
 ├─ @types/ms@2.1.0
@@ -4841,7 +4841,7 @@ yarn list v1.22.22
 │  ├─ caniuse-lite@^1.0.0
 │  ├─ lodash.memoize@^4.1.2
 │  └─ lodash.uniq@^4.5.0
-├─ caniuse-lite@1.0.30001832
+├─ caniuse-lite@1.0.30001833
 ├─ capture-exit@2.0.0
 │  └─ rsvp@^4.8.4
 ├─ case-sensitive-paths-webpack-plugin@2.2.0
@@ -10127,7 +10127,7 @@ yarn list v1.22.22
 │  ├─ unicode-match-property-ecmascript@^2.0.0
 │  └─ unicode-match-property-value-ecmascript@^2.2.1
 ├─ regjsgen@0.8.0
-├─ regjsparser@1.0.1
+├─ regjsparser@1.0.2
 │  └─ jsesc@~3.1.0
 ├─ reify@0.17.3
 │  ├─ acorn@^5.5.3
