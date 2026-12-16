@@ -4909,12 +4909,12 @@ dpic/jammy 2021.11.01-1 amd64
 dpkg-awk/jammy 1.2+nmu2 all
 dpkg-cross/jammy 2.6.18+nmu2 all
 dpkg-dev-el/jammy 37.8ubuntu1 all
-dpkg-dev/jammy-updates,jammy-security,now 1.21.1ubuntu2.6 all [installed,automatic]
+dpkg-dev/jammy-security,now 1.21.1ubuntu2.7 all [installed,automatic]
 dpkg-repack/jammy 1.50 all
 dpkg-sig/jammy 0.13.1+nmu4 all
 dpkg-source-gitarchive/jammy 0.1.3 all
 dpkg-www/jammy 2.62 all
-dpkg/jammy-updates,jammy-security,now 1.21.1ubuntu2.6 amd64 [installed]
+dpkg/jammy-security,now 1.21.1ubuntu2.7 amd64 [installed]
 dpo-tools/jammy 1.3-4 all
 dpt-i2o-raidutils/jammy 0.0.6-23 amd64
 dptfxtract/jammy 1.4.2-0ubuntu1 amd64
@@ -4984,7 +4984,7 @@ drumstick-tools/jammy 2.5.1-1 amd64
 dsdcc/jammy 1.9.3-1 amd64
 dsdp-doc/jammy 5.8-9.4build1 all
 dsdp/jammy 5.8-9.4build1 amd64
-dselect/jammy-updates,jammy-security 1.21.1ubuntu2.6 amd64
+dselect/jammy-security 1.21.1ubuntu2.7 amd64
 dsh/jammy 0.25.10-1.4 amd64
 dsmidiwifi/jammy 2build1 amd64
 dsniff/jammy 2.4b1+debian-30build1 amd64
@@ -18504,8 +18504,8 @@ libbox2d-dev/jammy 2.4.1-2ubuntu1 amd64
 libbox2d-doc/jammy 2.4.1-2ubuntu1 all
 libbox2d2/jammy 2.4.1-2ubuntu1 amd64
 libboxfort-dev/jammy 0.1.2-2 amd64
-libbpf-dev/jammy-updates,jammy-security 1:0.5.0-1ubuntu22.04.1 amd64
-libbpf0/jammy-updates,jammy-security 1:0.5.0-1ubuntu22.04.1 amd64
+libbpf-dev/jammy-security 1:0.5.0-1ubuntu22.04.2 amd64
+libbpf0/jammy-security 1:0.5.0-1ubuntu22.04.2 amd64
 libbpfcc-dev/jammy 0.18.0+ds-2 amd64
 libbpfcc/jammy 0.18.0+ds-2 amd64
 libbpp-core-dev/jammy 2.4.1-7 amd64
@@ -21103,9 +21103,9 @@ libdoxia-sitetools-java-doc/jammy 1.7.5-2 all
 libdoxia-sitetools-java/jammy 1.7.5-2 all
 libdoxygen-filter-perl/jammy 1.72-2.1 all
 libdpdk-dev/jammy-updates,jammy-security 21.11.9-0ubuntu0.22.04.2 amd64
-libdpkg-dev/jammy-updates,jammy-security 1.21.1ubuntu2.6 amd64
+libdpkg-dev/jammy-security 1.21.1ubuntu2.7 amd64
 libdpkg-parse-perl/jammy 0.03-2 all
-libdpkg-perl/jammy-updates,jammy-security,now 1.21.1ubuntu2.6 all [installed,automatic]
+libdpkg-perl/jammy-security,now 1.21.1ubuntu2.7 all [installed,automatic]
 libdqlite-dev/jammy 1.9.1-1 amd64
 libdqlite0/jammy 1.9.1-1 amd64
 libdr-sundown-perl/jammy 0.02-1build9 amd64
@@ -27411,11 +27411,11 @@ libgphobos76-riscv64-cross/jammy-updates,jammy-security 9.5.0-1ubuntu1~22.04cros
 libgphobos76-s390x-cross/jammy-updates,jammy-security 9.5.0-1ubuntu1~22.04.1cross1 all
 libgphobos76-x32-cross/jammy-updates,jammy-security 9.5.0-1ubuntu1~22.04cross1 all
 libgphobos76/jammy-updates,jammy-security 9.5.0-1ubuntu1~22.04.1 amd64
-libgphoto2-6/jammy-updates,jammy-security 2.5.27-1ubuntu0.2 amd64
-libgphoto2-dev-doc/jammy-updates,jammy-security 2.5.27-1ubuntu0.2 all
-libgphoto2-dev/jammy-updates,jammy-security 2.5.27-1ubuntu0.2 amd64
-libgphoto2-l10n/jammy-updates,jammy-security 2.5.27-1ubuntu0.2 all
-libgphoto2-port12/jammy-updates,jammy-security 2.5.27-1ubuntu0.2 amd64
+libgphoto2-6/jammy-security 2.5.27-1ubuntu0.3 amd64
+libgphoto2-dev-doc/jammy-security 2.5.27-1ubuntu0.3 all
+libgphoto2-dev/jammy-security 2.5.27-1ubuntu0.3 amd64
+libgphoto2-l10n/jammy-security 2.5.27-1ubuntu0.3 all
+libgphoto2-port12/jammy-security 2.5.27-1ubuntu0.3 amd64
 libgpiod-dev/jammy 1.6.3-1build1 amd64
 libgpiod-doc/jammy 1.6.3-1build1 all
 libgpiod2/jammy 1.6.3-1build1 amd64
@@ -35082,7 +35082,7 @@ libperl-critic-perl/jammy 1.140-1 all
 libperl-critic-policy-variables-prohibitlooponhash-perl/jammy 0.008-1 all
 libperl-critic-pulp-perl/jammy 99-1 all
 libperl-destruct-level-perl/jammy 0.02-2build8 amd64
-libperl-dev/jammy-updates,jammy-security 5.34.0-3ubuntu1.11 amd64
+libperl-dev/jammy-security 5.34.0-3ubuntu1.12 amd64
 libperl-metrics-simple-perl/jammy 1.0.1-1 all
 libperl-minimumversion-fast-perl/jammy 0.18-2 all
 libperl-minimumversion-perl/jammy 1.40-1 all
@@ -35094,7 +35094,7 @@ libperl4-corelibs-perl/jammy 0.004-2 all
 libperl4caml-ocaml-dev/jammy 0.9.5-5.1build2 amd64
 libperl4caml-ocaml-doc/jammy 0.9.5-5.1build2 all
 libperl4caml-ocaml/jammy 0.9.5-5.1build2 amd64
-libperl5.34/jammy-updates,jammy-security,now 5.34.0-3ubuntu1.11 amd64 [installed,automatic]
+libperl5.34/jammy-security,now 5.34.0-3ubuntu1.12 amd64 [installed,automatic]
 libperl6-caller-perl/jammy 0.100-3.1 all
 libperl6-export-attrs-perl/jammy 0.000006-1 all
 libperl6-export-perl/jammy 0.009-1.1 all
@@ -105809,7 +105809,7 @@ pat/jammy-updates,jammy-security 0.12.1-1ubuntu0.1 amd64
 patat/jammy 0.8.6.1-1build3 amd64
 patator/jammy 0.9-3build1 all
 patatt/jammy 0.4.9-1 all
-patch/jammy-security,now 2.7.6-7ubuntu0.22.04.1 amd64 [installed,automatic]
+patch/jammy-security,now 2.7.6-7ubuntu0.22.04.2 amd64 [installed,automatic]
 patchelf/jammy 0.14.3-1 amd64
 patchutils/jammy 0.4.2-1build2 amd64
 pathogen/jammy 1.1.1-5build1 amd64
@@ -106103,18 +106103,18 @@ performous-composer/jammy 2.0+20181009-gitbeeea23-2.1build1 amd64
 performous-tools/jammy 1.1+git20181118-5ubuntu3 amd64
 performous/jammy 1.1+git20181118-5ubuntu3 amd64
 perftest/jammy 4.4+0.37-1 amd64
-perl-base/jammy-updates,jammy-security,now 5.34.0-3ubuntu1.11 amd64 [installed]
+perl-base/jammy-security,now 5.34.0-3ubuntu1.12 amd64 [installed]
 perl-byacc/jammy 2.0-8 amd64
-perl-debug/jammy-updates,jammy-security 5.34.0-3ubuntu1.11 amd64
+perl-debug/jammy-security 5.34.0-3ubuntu1.12 amd64
 perl-depends/jammy 2016.1029+git8f67695-2 all
 perl-doc-html/jammy 5.26.0-4 all
-perl-doc/jammy-updates,jammy-security 5.34.0-3ubuntu1.11 all
-perl-modules-5.34/jammy-updates,jammy-security,now 5.34.0-3ubuntu1.11 all [installed,automatic]
+perl-doc/jammy-security 5.34.0-3ubuntu1.12 all
+perl-modules-5.34/jammy-security,now 5.34.0-3ubuntu1.12 all [installed,automatic]
 perl-openssl-defaults/jammy 5build2 amd64
 perl-stacktrace/jammy 0.09-3ubuntu5 amd64
 perl-tk/jammy 1:804.035-2build1 amd64
 perl6-readline/jammy 0.1.5-5build1 amd64
-perl/jammy-updates,jammy-security,now 5.34.0-3ubuntu1.11 amd64 [installed,automatic]
+perl/jammy-security,now 5.34.0-3ubuntu1.12 amd64 [installed,automatic]
 perlbal/jammy 1.80-3.1 all
 perlbrew/jammy 0.94-1 all
 perlconsole/jammy 0.4-4.1 all
@@ -121712,7 +121712,7 @@ wgalician-minimos/jammy 0.5-48 all
 wgerman-medical/jammy 20160103-6 all
 wget2-dev/jammy 1.99.1-2.2 amd64
 wget2/jammy 1.99.1-2.2 amd64
-wget/jammy-updates,jammy-security,now 1.21.2-2ubuntu1.5 amd64 [installed]
+wget/jammy-security,now 1.21.2-2ubuntu1.6 amd64 [installed]
 whalebuilder/jammy 0.8 all
 wham-align/jammy 0.1.5-8 amd64
 what-utils/jammy 1.5-0ubuntu1 all
@@ -122164,8 +122164,8 @@ xdemineur/jammy 2.1.1-21 amd64
 xdemorse/jammy 3.6.5-1 amd64
 xdesktopwaves/jammy 1.3-4.1 amd64
 xdeview/jammy 0.5.20-13 amd64
-xdg-dbus-proxy-tests/jammy-updates,jammy-security 0.1.3-1ubuntu0.1 amd64
-xdg-dbus-proxy/jammy-updates,jammy-security 0.1.3-1ubuntu0.1 amd64
+xdg-dbus-proxy-tests/jammy-security 0.1.3-1ubuntu0.2 amd64
+xdg-dbus-proxy/jammy-security 0.1.3-1ubuntu0.2 amd64
 xdg-desktop-portal-dev/jammy-updates 1.14.4-1ubuntu2~22.04.2 all
 xdg-desktop-portal-gnome/jammy-updates 42.1-0ubuntu2 amd64
 xdg-desktop-portal-gtk/jammy 1.14.0-1build1 amd64
