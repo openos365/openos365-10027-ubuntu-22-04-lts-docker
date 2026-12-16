@@ -1421,7 +1421,7 @@ yarn list v1.22.22
 │  ├─ dompurify@^3.5.0
 │  ├─ fflate@^0.4.8
 │  └─ preact@^10.29.3
-├─ @posthog/core@1.73.5
+├─ @posthog/core@1.73.6
 │  └─ @posthog/types@^1.429.2
 ├─ @posthog/types@1.429.2
 ├─ @qixian.cs/path-to-regexp@6.1.0
