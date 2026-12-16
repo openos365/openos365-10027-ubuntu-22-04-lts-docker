@@ -1415,9 +1415,9 @@ yarn list v1.22.22
 ├─ @panva/hkdf@1.2.1
 ├─ @pkgjs/parseargs@0.11.0
 ├─ @popperjs/core@2.11.8
-├─ @posthog/browser-common@0.16.7
-│  ├─ @posthog/core@^1.73.4
-│  ├─ @posthog/types@^1.429.1
+├─ @posthog/browser-common@0.16.8
+│  ├─ @posthog/core@^1.73.5
+│  ├─ @posthog/types@^1.429.2
 │  ├─ dompurify@^3.5.0
 │  ├─ fflate@^0.4.8
 │  └─ preact@^10.29.3
@@ -3839,9 +3839,9 @@ yarn list v1.22.22
 │  └─ semver@6.3.2
 ├─ @swc/helpers@0.4.11
 │  └─ tslib@^2.4.0
-├─ @tanstack/react-virtual@3.15.0
-│  └─ @tanstack/virtual-core@3.21.0
-├─ @tanstack/virtual-core@3.21.0
+├─ @tanstack/react-virtual@3.15.1
+│  └─ @tanstack/virtual-core@3.21.1
+├─ @tanstack/virtual-core@3.21.1
 ├─ @tokenizer/token@0.3.0
 ├─ @tootallnate/once@1.1.2
 ├─ @types/babel__core@7.20.5
@@ -9138,10 +9138,10 @@ yarn list v1.22.22
 ├─ postgres-date@1.0.7
 ├─ postgres-interval@1.2.0
 │  └─ xtend@^4.0.0
-├─ posthog-js@1.462.0
-│  ├─ @posthog/browser-common@^0.16.7
-│  ├─ @posthog/core@^1.73.4
-│  ├─ @posthog/types@^1.429.1
+├─ posthog-js@1.463.0
+│  ├─ @posthog/browser-common@^0.16.8
+│  ├─ @posthog/core@^1.73.5
+│  ├─ @posthog/types@^1.429.2
 │  ├─ core-js@^3.49.0
 │  ├─ core-js@3.51.0
 │  ├─ dompurify@^3.5.0
@@ -9585,6 +9585,7 @@ yarn list v1.22.22
 │  ├─ dir-glob@2.0.0
 │  │  ├─ arrify@^1.0.1
 │  │  └─ path-type@^3.0.0
+│  ├─ electron-to-chromium@1.5.508
 │  ├─ escape-string-regexp@1.0.5
 │  ├─ filesize@3.6.1
 │  ├─ find-up@3.0.0
