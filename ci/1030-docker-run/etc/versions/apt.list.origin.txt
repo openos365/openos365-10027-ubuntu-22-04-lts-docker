@@ -1180,12 +1180,12 @@ autossh/jammy 1.4g-1 amd64
 autosuspend/jammy 4.0.1-1 all
 autotalent/jammy 0.2-6 amd64
 autotools-dev/jammy 20220109.1 all
-avahi-autoipd/jammy-updates,jammy-security 0.8-5ubuntu5.5 amd64
-avahi-daemon/jammy-updates,jammy-security 0.8-5ubuntu5.5 amd64
-avahi-discover/jammy-updates,jammy-security 0.8-5ubuntu5.5 all
-avahi-dnsconfd/jammy-updates,jammy-security 0.8-5ubuntu5.5 amd64
-avahi-ui-utils/jammy-updates,jammy-security 0.8-5ubuntu5.5 amd64
-avahi-utils/jammy-updates,jammy-security 0.8-5ubuntu5.5 amd64
+avahi-autoipd/jammy-security 0.8-5ubuntu5.6 amd64
+avahi-daemon/jammy-security 0.8-5ubuntu5.6 amd64
+avahi-discover/jammy-security 0.8-5ubuntu5.6 all
+avahi-dnsconfd/jammy-security 0.8-5ubuntu5.6 amd64
+avahi-ui-utils/jammy-security 0.8-5ubuntu5.6 amd64
+avahi-utils/jammy-security 0.8-5ubuntu5.6 amd64
 avarice/jammy 2.14+svn392-1 amd64
 avce00/jammy 2.0.0-8 amd64
 averell/jammy 1.2.5-1.1 all
@@ -9017,7 +9017,7 @@ gdigi/jammy 0.4.0+git20200615+1c2c89f-3 amd64
 gdis-data/jammy 0.90-6build1 all
 gdis/jammy 0.90-6build1 amd64
 gdisk/jammy 1.0.8-4build1 amd64
-gdk-pixbuf-tests/jammy-updates,jammy-security 2.42.8+dfsg-1ubuntu0.5 amd64
+gdk-pixbuf-tests/jammy-security 2.42.8+dfsg-1ubuntu0.6 amd64
 gdl-astrolib/jammy 2021.12.26+dfsg-1 all
 gdl-coyote/jammy 2019.08.19-1 all
 gdl-mpfit/jammy 1.85+2017.01.03-4 all
@@ -9549,7 +9549,7 @@ gir1.2-atk-1.0/jammy 2.36.0-3build1 amd64
 gir1.2-atrildocument-1.5.0/jammy-updates,jammy-security 1.26.0-1ubuntu1.2 amd64
 gir1.2-atrilview-1.5.0/jammy-updates,jammy-security 1.26.0-1ubuntu1.2 amd64
 gir1.2-atspi-2.0/jammy 2.44.0-3 amd64
-gir1.2-avahi-0.6/jammy-updates,jammy-security 0.8-5ubuntu5.5 amd64
+gir1.2-avahi-0.6/jammy-security 0.8-5ubuntu5.6 amd64
 gir1.2-ayatanaappindicator-0.1/jammy 0.5.90-7ubuntu2 amd64
 gir1.2-ayatanaappindicator3-0.1/jammy 0.5.90-7ubuntu2 amd64
 gir1.2-ayatanacommon-0.0/jammy 0.9.7-1 amd64
@@ -9618,7 +9618,7 @@ gir1.2-gcr-3/jammy 3.40.0-4 amd64
 gir1.2-gda-5.0/jammy 5.2.10-2 amd64
 gir1.2-gdata-0.0/jammy 0.18.1-2build1 amd64
 gir1.2-gdesktopenums-3.0/jammy 42.0-1ubuntu1 amd64
-gir1.2-gdkpixbuf-2.0/jammy-updates,jammy-security 2.42.8+dfsg-1ubuntu0.5 amd64
+gir1.2-gdkpixbuf-2.0/jammy-security 2.42.8+dfsg-1ubuntu0.6 amd64
 gir1.2-gdl-3/jammy 3.40.0-1 amd64
 gir1.2-gdm-1.0/jammy-updates,jammy-security 42.0-1ubuntu7.22.04.6 amd64
 gir1.2-gee-0.8/jammy 0.20.5-2 amd64
@@ -13848,12 +13848,12 @@ hp48cc/jammy 1.3-6 amd64
 hpack/jammy 0.34.2-1build2 amd64
 hpanel/jammy 0.3.2-7 amd64
 hpcc/jammy 1.5.0-2.1 amd64
-hpijs-ppds/jammy-updates,jammy-security 3.21.12+dfsg0-1ubuntu0.4 all
+hpijs-ppds/jammy-security 3.21.12+dfsg0-1ubuntu0.5 all
 hping3/jammy 3.a2.ds2-10 amd64
-hplip-data/jammy-updates,jammy-security 3.21.12+dfsg0-1ubuntu0.4 all
-hplip-doc/jammy-updates,jammy-security 3.21.12+dfsg0-1ubuntu0.4 all
-hplip-gui/jammy-updates,jammy-security 3.21.12+dfsg0-1ubuntu0.4 all
-hplip/jammy-updates,jammy-security 3.21.12+dfsg0-1ubuntu0.4 amd64
+hplip-data/jammy-security 3.21.12+dfsg0-1ubuntu0.5 all
+hplip-doc/jammy-security 3.21.12+dfsg0-1ubuntu0.5 all
+hplip-gui/jammy-security 3.21.12+dfsg0-1ubuntu0.5 all
+hplip/jammy-security 3.21.12+dfsg0-1ubuntu0.5 amd64
 hprof-conv/jammy 10.0.0+r36-3 amd64
 hpsockd/jammy 0.17build3 amd64
 hsail-tools/jammy 0~20180830-1build1 amd64
@@ -17964,21 +17964,21 @@ libautocomplete-java/jammy 2.5.3-1 all
 libautomaton-java/jammy 1.11-8+dfsg1-1.1 all
 libautopilot-gtk/jammy 1.6.1 amd64
 libautovivification-perl/jammy 0.18-1build4 amd64
-libavahi-client-dev/jammy-updates,jammy-security 0.8-5ubuntu5.5 amd64
-libavahi-client3/jammy-updates,jammy-security,now 0.8-5ubuntu5.5 amd64 [installed,automatic]
-libavahi-common-data/jammy-updates,jammy-security,now 0.8-5ubuntu5.5 amd64 [installed,automatic]
-libavahi-common-dev/jammy-updates,jammy-security 0.8-5ubuntu5.5 amd64
-libavahi-common3/jammy-updates,jammy-security,now 0.8-5ubuntu5.5 amd64 [installed,automatic]
-libavahi-compat-libdnssd-dev/jammy-updates,jammy-security 0.8-5ubuntu5.5 amd64
-libavahi-compat-libdnssd1/jammy-updates,jammy-security 0.8-5ubuntu5.5 amd64
-libavahi-core-dev/jammy-updates,jammy-security 0.8-5ubuntu5.5 amd64
-libavahi-core7/jammy-updates,jammy-security 0.8-5ubuntu5.5 amd64
-libavahi-glib-dev/jammy-updates,jammy-security 0.8-5ubuntu5.5 amd64
-libavahi-glib1/jammy-updates,jammy-security 0.8-5ubuntu5.5 amd64
-libavahi-gobject-dev/jammy-updates,jammy-security 0.8-5ubuntu5.5 amd64
-libavahi-gobject0/jammy-updates,jammy-security 0.8-5ubuntu5.5 amd64
-libavahi-ui-gtk3-0/jammy-updates,jammy-security 0.8-5ubuntu5.5 amd64
-libavahi-ui-gtk3-dev/jammy-updates,jammy-security 0.8-5ubuntu5.5 amd64
+libavahi-client-dev/jammy-security 0.8-5ubuntu5.6 amd64
+libavahi-client3/jammy-security,now 0.8-5ubuntu5.6 amd64 [installed,automatic]
+libavahi-common-data/jammy-security,now 0.8-5ubuntu5.6 amd64 [installed,automatic]
+libavahi-common-dev/jammy-security 0.8-5ubuntu5.6 amd64
+libavahi-common3/jammy-security,now 0.8-5ubuntu5.6 amd64 [installed,automatic]
+libavahi-compat-libdnssd-dev/jammy-security 0.8-5ubuntu5.6 amd64
+libavahi-compat-libdnssd1/jammy-security 0.8-5ubuntu5.6 amd64
+libavahi-core-dev/jammy-security 0.8-5ubuntu5.6 amd64
+libavahi-core7/jammy-security 0.8-5ubuntu5.6 amd64
+libavahi-glib-dev/jammy-security 0.8-5ubuntu5.6 amd64
+libavahi-glib1/jammy-security 0.8-5ubuntu5.6 amd64
+libavahi-gobject-dev/jammy-security 0.8-5ubuntu5.6 amd64
+libavahi-gobject0/jammy-security 0.8-5ubuntu5.6 amd64
+libavahi-ui-gtk3-0/jammy-security 0.8-5ubuntu5.6 amd64
+libavahi-ui-gtk3-dev/jammy-security 0.8-5ubuntu5.6 amd64
 libavalon-framework-java-doc/jammy 4.2.0-10 all
 libavalon-framework-java/jammy 4.2.0-10 all
 libavc1394-0/jammy 0.5.4-5build2 amd64
@@ -22850,7 +22850,7 @@ libgctp-2.0.0/jammy 2.0.0-6 amd64
 libgctp-dev/jammy 2.0.0-6 amd64
 libgcu0v5/jammy 0.14.17-6.1 amd64
 libgd-barcode-perl/jammy 1.15-7 all
-libgd-dev/jammy-updates,jammy-security 2.3.0-2ubuntu2.3 amd64
+libgd-dev/jammy-security 2.3.0-2ubuntu2.4 amd64
 libgd-gd2-noxpm-ocaml-dev/jammy 1.0~alpha5-9build4 all
 libgd-gd2-noxpm-ocaml/jammy 1.0~alpha5-9build4 all
 libgd-graph-perl/jammy 1.54~ds-3 all
@@ -22861,8 +22861,8 @@ libgd-perl/jammy-updates,jammy-security 2.76-2ubuntu0.1 amd64
 libgd-securityimage-perl/jammy 1.75-1 all
 libgd-svg-perl/jammy 0.33-3 all
 libgd-text-perl/jammy 0.86-10 all
-libgd-tools/jammy-updates,jammy-security 2.3.0-2ubuntu2.3 amd64
-libgd3/jammy-updates,jammy-security,now 2.3.0-2ubuntu2.3 amd64 [installed,automatic]
+libgd-tools/jammy-security 2.3.0-2ubuntu2.4 amd64
+libgd3/jammy-security,now 2.3.0-2ubuntu2.4 amd64 [installed,automatic]
 libgda-5.0-4/jammy 5.2.10-2 amd64
 libgda-5.0-bin/jammy 5.2.10-2 amd64
 libgda-5.0-common/jammy 5.2.10-2 all
@@ -22903,15 +22903,15 @@ libgdcm3.0/jammy 3.0.10-1build2 amd64
 libgdf-dev/jammy 0.1.3-11 amd64
 libgdf0/jammy 0.1.3-11 amd64
 libgdiplus/jammy 6.0.4+dfsg-2 amd64
-libgdk-pixbuf-2.0-0/jammy-updates,jammy-security 2.42.8+dfsg-1ubuntu0.5 amd64
-libgdk-pixbuf-2.0-dev/jammy-updates,jammy-security 2.42.8+dfsg-1ubuntu0.5 amd64
+libgdk-pixbuf-2.0-0/jammy-security 2.42.8+dfsg-1ubuntu0.6 amd64
+libgdk-pixbuf-2.0-dev/jammy-security 2.42.8+dfsg-1ubuntu0.6 amd64
 libgdk-pixbuf-xlib-2.0-0/jammy 2.40.2-2build4 amd64
 libgdk-pixbuf-xlib-2.0-dev/jammy 2.40.2-2build4 amd64
 libgdk-pixbuf2.0-0/jammy 2.40.2-2build4 amd64
-libgdk-pixbuf2.0-bin/jammy-updates,jammy-security 2.42.8+dfsg-1ubuntu0.5 amd64
-libgdk-pixbuf2.0-common/jammy-updates,jammy-security 2.42.8+dfsg-1ubuntu0.5 all
+libgdk-pixbuf2.0-bin/jammy-security 2.42.8+dfsg-1ubuntu0.6 amd64
+libgdk-pixbuf2.0-common/jammy-security 2.42.8+dfsg-1ubuntu0.6 all
 libgdk-pixbuf2.0-dev/jammy 2.40.2-2build4 amd64
-libgdk-pixbuf2.0-doc/jammy-updates,jammy-security 2.42.8+dfsg-1ubuntu0.5 all
+libgdk-pixbuf2.0-doc/jammy-security 2.42.8+dfsg-1ubuntu0.6 all
 libgdk3.0-cil-dev/jammy 2.99.3-4build1 amd64
 libgdk3.0-cil/jammy 2.99.3-4build1 amd64
 libgdl-3-5/jammy 3.40.0-1 amd64
@@ -28060,8 +28060,8 @@ libhowardhinnant-date-dev/jammy 3.0.1-4 amd64
 libhowardhinnant-date-tz3/jammy 3.0.1-4 amd64
 libhpdf-2.3.0/jammy 2.3.0+dfsg-1build1 amd64
 libhpdf-dev/jammy 2.3.0+dfsg-1build1 amd64
-libhpmud-dev/jammy-updates,jammy-security 3.21.12+dfsg0-1ubuntu0.4 amd64
-libhpmud0/jammy-updates,jammy-security 3.21.12+dfsg0-1ubuntu0.4 amd64
+libhpmud-dev/jammy-security 3.21.12+dfsg0-1ubuntu0.5 amd64
+libhpmud0/jammy-security 3.21.12+dfsg0-1ubuntu0.5 amd64
 libhppcrt-java/jammy 0.7.5-2 all
 libhpptools-dev/jammy 1.1.1-5 all
 libhsa-runtime-dev/jammy-updates 5.0.0-1ubuntu0.1 amd64
@@ -28116,7 +28116,7 @@ libhtml-formhandler-model-dbic-perl/jammy 0.29-1.1 all
 libhtml-formhandler-perl/jammy 0.40068-1 all
 libhtml-fromtext-perl/jammy 2.07-1.1 all
 libhtml-gentoc-perl/jammy 3.20-2.1 all
-libhtml-gumbo-perl/jammy 0.18-2build4 amd64
+libhtml-gumbo-perl/jammy-security 0.18-2ubuntu0.22.04.1 amd64
 libhtml-highlight-perl/jammy 0.20-7.1 all
 libhtml-html5-builder-perl/jammy 0.004-2.1 all
 libhtml-html5-entities-perl/jammy 0.004-1.1 all
@@ -28775,8 +28775,8 @@ libip4tc-dev/jammy-updates 1.8.7-1ubuntu5.2 amd64
 libip4tc2/jammy-updates,now 1.8.7-1ubuntu5.2 amd64 [installed,automatic]
 libip6tc-dev/jammy-updates 1.8.7-1ubuntu5.2 amd64
 libip6tc2/jammy-updates 1.8.7-1ubuntu5.2 amd64
-libipa-hbac-dev/jammy-updates,jammy-security 2.6.3-1ubuntu3.10 amd64
-libipa-hbac0/jammy-updates,jammy-security 2.6.3-1ubuntu3.10 amd64
+libipa-hbac-dev/jammy-security 2.6.3-1ubuntu3.11 amd64
+libipa-hbac0/jammy-security 2.6.3-1ubuntu3.11 amd64
 libipaddr-ocaml-dev/jammy 5.2.0-1build2 amd64
 libipaddr-ocaml/jammy 5.2.0-1build2 amd64
 libipc-filter-perl/jammy 0.004-2.1 all
@@ -33321,7 +33321,7 @@ libnss-nis/jammy 3.1-0ubuntu6 amd64
 libnss-nisplus/jammy 1.3-0ubuntu6 amd64
 libnss-pgsql2/jammy 1.4.0debian-8 amd64
 libnss-resolve/jammy-updates,jammy-security 249.11-0ubuntu3.23 amd64
-libnss-sss/jammy-updates,jammy-security 2.6.3-1ubuntu3.10 amd64
+libnss-sss/jammy-security 2.6.3-1ubuntu3.11 amd64
 libnss-systemd/jammy-updates,jammy-security,now 249.11-0ubuntu3.23 amd64 [installed,automatic]
 libnss-tls/jammy 1.1-1 amd64
 libnss-unknown/jammy 0.0.2-2 amd64
@@ -34782,7 +34782,7 @@ libpam-slurm/jammy 21.08.5-2ubuntu1 amd64
 libpam-snapper/jammy 0.9.0-1 amd64
 libpam-ssh-agent-auth/jammy 0.10.3-3.1ubuntu2 amd64
 libpam-ssh/jammy 2.3+ds-6 amd64
-libpam-sss/jammy-updates,jammy-security 2.6.3-1ubuntu3.10 amd64
+libpam-sss/jammy-security 2.6.3-1ubuntu3.11 amd64
 libpam-systemd/jammy-updates,jammy-security,now 249.11-0ubuntu3.23 amd64 [installed,automatic]
 libpam-tacplus/jammy 1.3.8-2.1 amd64
 libpam-tmpdir/jammy 0.09build1 amd64
@@ -38777,7 +38777,7 @@ libsamplerate0-dev/jammy 0.2.2-1build1 amd64
 libsamplerate0/jammy 0.2.2-1build1 amd64
 libsane-common/jammy 1.1.1-5 all
 libsane-dev/jammy 1.1.1-5 amd64
-libsane-hpaio/jammy-updates,jammy-security 3.21.12+dfsg0-1ubuntu0.4 amd64
+libsane-hpaio/jammy-security 3.21.12+dfsg0-1ubuntu0.5 amd64
 libsane1/jammy 1.1.1-5 amd64
 libsane/jammy 1.1.1-5 amd64
 libsanlock-client1/jammy 3.8.4-1build2 amd64
@@ -39677,15 +39677,15 @@ libssl3/jammy-updates,jammy-security,now 3.0.2-0ubuntu1.31 amd64 [installed]
 libssm-bin/jammy 1.4.0-2 amd64
 libssm-dev/jammy 1.4.0-2 amd64
 libssm2/jammy 1.4.0-2 amd64
-libsss-certmap-dev/jammy-updates,jammy-security 2.6.3-1ubuntu3.10 amd64
-libsss-certmap0/jammy-updates,jammy-security 2.6.3-1ubuntu3.10 amd64
-libsss-idmap-dev/jammy-updates,jammy-security 2.6.3-1ubuntu3.10 amd64
-libsss-idmap0/jammy-updates,jammy-security 2.6.3-1ubuntu3.10 amd64
-libsss-nss-idmap-dev/jammy-updates,jammy-security 2.6.3-1ubuntu3.10 amd64
-libsss-nss-idmap0/jammy-updates,jammy-security 2.6.3-1ubuntu3.10 amd64
-libsss-simpleifp-dev/jammy-updates,jammy-security 2.6.3-1ubuntu3.10 amd64
-libsss-simpleifp0/jammy-updates,jammy-security 2.6.3-1ubuntu3.10 amd64
-libsss-sudo/jammy-updates,jammy-security 2.6.3-1ubuntu3.10 amd64
+libsss-certmap-dev/jammy-security 2.6.3-1ubuntu3.11 amd64
+libsss-certmap0/jammy-security 2.6.3-1ubuntu3.11 amd64
+libsss-idmap-dev/jammy-security 2.6.3-1ubuntu3.11 amd64
+libsss-idmap0/jammy-security 2.6.3-1ubuntu3.11 amd64
+libsss-nss-idmap-dev/jammy-security 2.6.3-1ubuntu3.11 amd64
+libsss-nss-idmap0/jammy-security 2.6.3-1ubuntu3.11 amd64
+libsss-simpleifp-dev/jammy-security 2.6.3-1ubuntu3.11 amd64
+libsss-simpleifp0/jammy-security 2.6.3-1ubuntu3.11 amd64
+libsss-sudo/jammy-security 2.6.3-1ubuntu3.11 amd64
 libsstp-api-0-dev/jammy 1.0.17-1 amd64
 libsstp-api-0/jammy 1.0.17-1 amd64
 libssu-dev/jammy 0.10.0-3build1 amd64
@@ -99689,7 +99689,7 @@ live-manual-pdf/jammy 2:20151217.1 all
 live-manual-txt/jammy 2:20151217.1 all
 live-manual/jammy 2:20151217.1 all
 live-tools/jammy 1:20190831build1 all
-livecd-rootfs/jammy-updates 2.765.57 amd64
+livecd-rootfs/jammy-updates 2.765.59 amd64
 lives-data/jammy 3.0.2-1.1ubuntu1 all
 lives-plugins/jammy 3.0.2-1.1ubuntu1 amd64
 lives/jammy 3.0.2-1.1ubuntu1 amd64
@@ -107479,14 +107479,14 @@ printer-driver-foo2zjs-common/jammy-updates,jammy-security 20200505dfsg0-2ubuntu
 printer-driver-foo2zjs/jammy-updates,jammy-security 20200505dfsg0-2ubuntu2.22.04.1 amd64
 printer-driver-fujixerox/jammy 1.1.0+ds-4 amd64
 printer-driver-gutenprint/jammy 5.3.3-9 amd64
-printer-driver-hpcups/jammy-updates,jammy-security 3.21.12+dfsg0-1ubuntu0.4 amd64
-printer-driver-hpijs/jammy-updates,jammy-security 3.21.12+dfsg0-1ubuntu0.4 amd64
+printer-driver-hpcups/jammy-security 3.21.12+dfsg0-1ubuntu0.5 amd64
+printer-driver-hpijs/jammy-security 3.21.12+dfsg0-1ubuntu0.5 amd64
 printer-driver-indexbraille/jammy 1.2.3-4 amd64
 printer-driver-m2300w/jammy 0.51-15build1 amd64
 printer-driver-min12xxw/jammy 0.0.9-11build2 amd64
 printer-driver-oki/jammy 1.0.1-1.1 all
 printer-driver-pnm2ppa/jammy 1.13+nondbs-0ubuntu9 amd64
-printer-driver-postscript-hp/jammy-updates,jammy-security 3.21.12+dfsg0-1ubuntu0.4 amd64
+printer-driver-postscript-hp/jammy-security 3.21.12+dfsg0-1ubuntu0.5 amd64
 printer-driver-ptouch/jammy 1.6-2build1 amd64
 printer-driver-pxljr/jammy 1.4+repack0-6build1 amd64
 printer-driver-sag-gdi/jammy 0.1-8 all
@@ -108687,7 +108687,7 @@ python-semantic-version-doc/jammy 2.8.5-1 all
 python-senlinclient-doc/jammy 2.3.0-0ubuntu1 all
 python-sense-emu-doc/jammy 1.2-0ubuntu1 all
 python-seqcluster-doc/jammy 1.2.8+ds-1 all
-python-setuptools-doc/jammy-updates,jammy-security 59.6.0-1.2ubuntu0.22.04.3 all
+python-setuptools-doc/jammy-security 59.6.0-1.2ubuntu0.22.04.4 all
 python-setuptools/jammy-updates,jammy-security 44.1.1-1.2ubuntu0.22.04.1 all
 python-sfepy-doc/jammy 2021.4-1ubuntu1 all
 python-sfml-doc/jammy 2.2~git20150611.196c88+dfsg-7build1 all
@@ -109048,7 +109048,7 @@ python3-autopilot-tests/jammy 1.6.1+21.04.20210120-0ubuntu6 all
 python3-autopilot-trace/jammy 1.6.1+21.04.20210120-0ubuntu6 amd64
 python3-autopilot/jammy 1.6.1+21.04.20210120-0ubuntu6 all
 python3-av/jammy 8.1.0-3build1 amd64
-python3-avahi/jammy-updates,jammy-security 0.8-5ubuntu5.5 amd64
+python3-avahi/jammy-security 0.8-5ubuntu5.6 amd64
 python3-avogadro/jammy 1.95.1-8 amd64
 python3-avro/jammy 1.11.0+dfsg-1 all
 python3-aws-requests-auth/jammy 0.4.3-2 all
@@ -110555,7 +110555,7 @@ python3-libhamlib2/jammy 4.3.1-1build2 amd64
 python3-libhfst/jammy 3.15.4-2 all
 python3-libi8x/jammy 0.0.5-1build4 amd64
 python3-libiio/jammy 0.23-2 all
-python3-libipa-hbac/jammy-updates,jammy-security 2.6.3-1ubuntu3.10 amd64
+python3-libipa-hbac/jammy-security 2.6.3-1ubuntu3.11 amd64
 python3-libknot/jammy 3.1.6-1ubuntu1 all
 python3-liblinear/jammy 2.3.0+dfsg-5 all
 python3-liblnk/jammy 20181227-1.1build2 amd64
@@ -110583,7 +110583,7 @@ python3-libsigscan/jammy 20201117-1build1 amd64
 python3-libsmbios/jammy 2.4.3-1build1 all
 python3-libsmdev/jammy 20190315-2build1 amd64
 python3-libsmraw/jammy 20181227-2build1 amd64
-python3-libsss-nss-idmap/jammy-updates,jammy-security 2.6.3-1ubuntu3.10 amd64
+python3-libsss-nss-idmap/jammy-security 2.6.3-1ubuntu3.11 amd64
 python3-libsvm/jammy 3.24+ds-6 all
 python3-libthumbor/jammy 1.3.3-2 all
 python3-libtiff/jammy 0.4.4+ds-1build1 amd64
@@ -111253,7 +111253,7 @@ python3-pip/jammy-updates,jammy-security,now 22.0.2+dfsg-1ubuntu0.7 all [install
 python3-pipdeptree/jammy 2.2.0-3 amd64
 python3-piston-mini-client/jammy 0.7.5-0ubuntu7 all
 python3-pivy/jammy-updates 0.6.5-1ubuntu0.22.04.1 amd64
-python3-pkg-resources/jammy-updates,jammy-security,now 59.6.0-1.2ubuntu0.22.04.3 all [installed,automatic]
+python3-pkg-resources/jammy-security,now 59.6.0-1.2ubuntu0.22.04.4 all [installed,automatic]
 python3-pkgconfig/jammy 1.5.5-1 all
 python3-pkginfo/jammy 1.8.2-1 all
 python3-pki-base/jammy 11.0.0-1 all
@@ -112106,8 +112106,8 @@ python3-setuptools-git/jammy 1.2-3 all
 python3-setuptools-rust/jammy 1.2.0-1 all
 python3-setuptools-scm-git-archive/jammy 1.1-4 all
 python3-setuptools-scm/jammy 6.4.2-1 all
-python3-setuptools-whl/jammy-updates,jammy-security 59.6.0-1.2ubuntu0.22.04.3 all
-python3-setuptools/jammy-updates,jammy-security,now 59.6.0-1.2ubuntu0.22.04.3 all [installed,automatic]
+python3-setuptools-whl/jammy-security 59.6.0-1.2ubuntu0.22.04.4 all
+python3-setuptools/jammy-security,now 59.6.0-1.2ubuntu0.22.04.4 all [installed,automatic]
 python3-sexpdata/jammy 0.0.3-2 all
 python3-sfepy/jammy 2021.4-1ubuntu1 amd64
 python3-sfml/jammy 2.2~git20150611.196c88+dfsg-7build1 amd64
@@ -112315,7 +112315,7 @@ python3-ssdeep/jammy 3.1+dfsg-3build5 amd64
 python3-sshpubkeys/jammy 3.1.0-2.1 all
 python3-sshtunnel/jammy 0.1.4-2 all
 python3-ssoclient/jammy 2.1.2 all
-python3-sss/jammy-updates,jammy-security 2.6.3-1ubuntu3.10 amd64
+python3-sss/jammy-security 2.6.3-1ubuntu3.11 amd64
 python3-stack-data/jammy 0.1.4-1 all
 python3-stardicter/jammy 1.2-1 all
 python3-starlette/jammy 0.18.0-1 all
@@ -115417,7 +115417,7 @@ rst2pdf/jammy 0.98-2 all
 rstat-client/jammy 4.0.1-11 amd64
 rstatd/jammy 4.0.1-11 amd64
 rstcheck/jammy 3.3.1-6 all
-rsync/jammy-updates,jammy-security,now 3.2.8-0ubuntu0.22.04.1 amd64 [installed]
+rsync/jammy-security,now 3.2.8-0ubuntu0.22.04.2 amd64 [installed]
 rsyncrypto/jammy 1.14-1.2build1 amd64
 rsyslog-czmq/jammy-security 8.2112.0-2ubuntu2.8 amd64
 rsyslog-doc/jammy 8.2202.0+dfsg-1 all
@@ -118379,18 +118379,18 @@ ssmping/jammy 0.9.1-4 amd64
 ssmtp/jammy 2.64-10 amd64
 ssocr/jammy 2.22.1-1 amd64
 sspace/jammy 2.1.1+dfsg-6 all
-sssd-ad-common/jammy-updates,jammy-security 2.6.3-1ubuntu3.10 amd64
-sssd-ad/jammy-updates,jammy-security 2.6.3-1ubuntu3.10 amd64
-sssd-common/jammy-updates,jammy-security 2.6.3-1ubuntu3.10 amd64
-sssd-dbus/jammy-updates,jammy-security 2.6.3-1ubuntu3.10 amd64
-sssd-ipa/jammy-updates,jammy-security 2.6.3-1ubuntu3.10 amd64
-sssd-kcm/jammy-updates,jammy-security 2.6.3-1ubuntu3.10 amd64
-sssd-krb5-common/jammy-updates,jammy-security 2.6.3-1ubuntu3.10 amd64
-sssd-krb5/jammy-updates,jammy-security 2.6.3-1ubuntu3.10 amd64
-sssd-ldap/jammy-updates,jammy-security 2.6.3-1ubuntu3.10 amd64
-sssd-proxy/jammy-updates,jammy-security 2.6.3-1ubuntu3.10 amd64
-sssd-tools/jammy-updates,jammy-security 2.6.3-1ubuntu3.10 amd64
-sssd/jammy-updates,jammy-security 2.6.3-1ubuntu3.10 amd64
+sssd-ad-common/jammy-security 2.6.3-1ubuntu3.11 amd64
+sssd-ad/jammy-security 2.6.3-1ubuntu3.11 amd64
+sssd-common/jammy-security 2.6.3-1ubuntu3.11 amd64
+sssd-dbus/jammy-security 2.6.3-1ubuntu3.11 amd64
+sssd-ipa/jammy-security 2.6.3-1ubuntu3.11 amd64
+sssd-kcm/jammy-security 2.6.3-1ubuntu3.11 amd64
+sssd-krb5-common/jammy-security 2.6.3-1ubuntu3.11 amd64
+sssd-krb5/jammy-security 2.6.3-1ubuntu3.11 amd64
+sssd-ldap/jammy-security 2.6.3-1ubuntu3.11 amd64
+sssd-proxy/jammy-security 2.6.3-1ubuntu3.11 amd64
+sssd-tools/jammy-security 2.6.3-1ubuntu3.11 amd64
+sssd/jammy-security 2.6.3-1ubuntu3.11 amd64
 ssshtest/jammy 0.0+git20190416.6f5438a-2 all
 ssss/jammy 0.5-5 amd64
 sstp-client/jammy 1.0.17-1 amd64
@@ -121241,20 +121241,20 @@ vim-addon-mw-utils/jammy 0.2-4 all
 vim-airline-themes/jammy 0+git.20180730-6e798f9-1.1 all
 vim-airline/jammy 0.11-1 all
 vim-ale/jammy 3.1.0-1 all
-vim-athena/jammy-updates,jammy-security 2:8.2.3995-1ubuntu2.36 amd64
+vim-athena/jammy-security 2:8.2.3995-1ubuntu2.37 amd64
 vim-autopep8/jammy 1.2.0-2 all
 vim-bitbake/jammy 0~git20220408-1 all
 vim-command-t/jammy 5.0.2-5-g7147ba9-1build2 amd64
-vim-common/jammy-updates,jammy-security,now 2:8.2.3995-1ubuntu2.36 all [installed,automatic]
+vim-common/jammy-security,now 2:8.2.3995-1ubuntu2.37 all [installed,automatic]
 vim-ctrlp/jammy 1.81-1 all
-vim-doc/jammy-updates,jammy-security 2:8.2.3995-1ubuntu2.36 all
+vim-doc/jammy-security 2:8.2.3995-1ubuntu2.37 all
 vim-editorconfig/jammy 0.3.3+dfsg-2.1 all
 vim-fugitive/jammy 3.4-1 all
 vim-git-hub/jammy 2.1.3-1 all
 vim-gitgutter/jammy 0~20200414-2 all
-vim-gtk3/jammy-updates,jammy-security 2:8.2.3995-1ubuntu2.36 amd64
-vim-gtk/jammy-updates,jammy-security 2:8.2.3995-1ubuntu2.36 all
-vim-gui-common/jammy-updates,jammy-security 2:8.2.3995-1ubuntu2.36 all
+vim-gtk3/jammy-security 2:8.2.3995-1ubuntu2.37 amd64
+vim-gtk/jammy-security 2:8.2.3995-1ubuntu2.37 all
+vim-gui-common/jammy-security 2:8.2.3995-1ubuntu2.37 all
 vim-haproxy/jammy-updates,jammy-security 2.4.30-0ubuntu0.22.04.4 all
 vim-icinga2/jammy 2.13.2-1build2 all
 vim-julia/jammy 0.0~git20211208.e497299-1 all
@@ -121263,14 +121263,14 @@ vim-lastplace/jammy 3.1.1-2 all
 vim-latexsuite/jammy 1:1.10.0-1 all
 vim-ledger/jammy 1.2.0-2 all
 vim-migemo/jammy 1:1.2+gh0.20150404-7.1 all
-vim-nox/jammy-updates,jammy-security 2:8.2.3995-1ubuntu2.36 amd64
+vim-nox/jammy-security 2:8.2.3995-1ubuntu2.37 amd64
 vim-pathogen/jammy 2.4-5 all
 vim-poke/jammy 2.1+dfsg-2 all
 vim-puppet/jammy 4~20181115+git4793b074-2 all
 vim-python-jedi/jammy 0.18.0-1 all
 vim-rails/jammy 4.5~20110829-2 all
 vim-redact-pass/jammy 1.7.4-5 all
-vim-runtime/jammy-updates,jammy-security,now 2:8.2.3995-1ubuntu2.36 all [installed,automatic]
+vim-runtime/jammy-security,now 2:8.2.3995-1ubuntu2.37 all [installed,automatic]
 vim-scripts/jammy 20210124.2 all
 vim-snipmate/jammy 0.87-6 all
 vim-snippets/jammy 1.0.0-7 all
@@ -121281,7 +121281,7 @@ vim-syntax-docker/jammy-updates,jammy-security 20.10.21-0ubuntu1~22.04.8 all
 vim-syntax-gtk/jammy 20110314-1.1 all
 vim-tabular/jammy 1.0-6 all
 vim-textobj-user/jammy 0.7.6-2 all
-vim-tiny/jammy-updates,jammy-security 2:8.2.3995-1ubuntu2.36 amd64
+vim-tiny/jammy-security 2:8.2.3995-1ubuntu2.37 amd64
 vim-tjp/jammy 3.7.1-1 all
 vim-tlib/jammy 1.27-5 all
 vim-ultisnips/jammy 3.1-3.1 all
@@ -121290,7 +121290,7 @@ vim-vimerl-syntax/jammy 1.4.1+git20120509.89111c7-2.1 all
 vim-vimerl/jammy 1.4.1+git20120509.89111c7-2.1 all
 vim-voom/jammy 5.3-8 all
 vim-youcompleteme/jammy 0+20200825+git2afee9d+ds-2 all
-vim/jammy-updates,jammy-security,now 2:8.2.3995-1ubuntu2.36 amd64 [installed]
+vim/jammy-security,now 2:8.2.3995-1ubuntu2.37 amd64 [installed]
 vinagre/jammy 3.22.0-8ubuntu2 amd64
 vinetto/jammy 1:0.8.0-3 all
 vino/jammy 3.22.0-6ubuntu3 amd64
@@ -122819,7 +122819,7 @@ xwit/jammy 3.4-16 amd64
 xwpe/jammy 1.5.30a-3 amd64
 xwrited/jammy 3-1 amd64
 xwrits/jammy 2.21-6.1build1 amd64
-xxd/jammy-updates,jammy-security,now 2:8.2.3995-1ubuntu2.36 amd64 [installed,automatic]
+xxd/jammy-security,now 2:8.2.3995-1ubuntu2.37 amd64 [installed,automatic]
 xxdiff-scripts/jammy-updates 1:5.0~b1+git20211103+dfsg-1ubuntu0.1 all
 xxdiff/jammy-updates 1:5.0~b1+git20211103+dfsg-1ubuntu0.1 amd64
 xxhash/jammy 0.8.1-1 amd64
