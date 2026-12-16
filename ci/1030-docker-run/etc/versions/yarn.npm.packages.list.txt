@@ -11768,7 +11768,6 @@ yarn list v1.22.22
 ├─ xml-name-validator@3.0.0
 ├─ xml2js@0.4.23
 │  ├─ sax@>=0.6.0
-│  ├─ sax@1.8.0
 │  └─ xmlbuilder@~11.0.0
 ├─ xmlbuilder@11.0.1
 ├─ xmlchars@2.2.0

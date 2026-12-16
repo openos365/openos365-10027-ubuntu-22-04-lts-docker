@@ -9451,7 +9451,7 @@ gfxboot-themes/jammy 4.5.73-2 all
 gfxboot/jammy 4.5.73-2 amd64
 ggd-utils/jammy-updates,jammy-security 1.0.0+ds-1ubuntu0.22.04.1 amd64
 ggobi/jammy 2.1.11-2build1 amd64
-gh/unknown,now 2.107.0 amd64 [installed]
+gh/unknown,now 2.108.0 amd64 [installed]
 ghc-doc/jammy 8.8.4-3 all
 ghc-prof/jammy 8.8.4-3 amd64
 ghc/jammy 8.8.4-3 amd64
@@ -37014,10 +37014,10 @@ librpmem1-debug/jammy 1.11.1-3build1 amd64
 librpmem1/jammy 1.11.1-3build1 amd64
 librpmio9/jammy 4.17.0+dfsg1-4build1 amd64
 librpmsign9/jammy 4.17.0+dfsg1-4build1 amd64
-librrd-dev/jammy 1.7.2-3ubuntu6 amd64
-librrd8/jammy 1.7.2-3ubuntu6 amd64
-librrdp-perl/jammy 1.7.2-3ubuntu6 all
-librrds-perl/jammy 1.7.2-3ubuntu6 amd64
+librrd-dev/jammy-security 1.7.2-3ubuntu6.2 amd64
+librrd8/jammy-security 1.7.2-3ubuntu6.2 amd64
+librrdp-perl/jammy-security 1.7.2-3ubuntu6.2 all
+librrds-perl/jammy-security 1.7.2-3ubuntu6.2 amd64
 librrdtool-oo-perl/jammy 0.36-2 all
 librresult-ocaml-dev/jammy 0.7.0-1build1 amd64
 librresult-ocaml/jammy 0.7.0-1build1 amd64
@@ -100024,8 +100024,8 @@ lua-rex-tre-dev/jammy 2.9.1-2 amd64
 lua-rex-tre/jammy 2.9.1-2 amd64
 lua-rings-dev/jammy 1.3.0-3.1 amd64
 lua-rings/jammy 1.3.0-3.1 amd64
-lua-rrd-dev/jammy 1.7.2-3ubuntu6 amd64
-lua-rrd/jammy 1.7.2-3ubuntu6 amd64
+lua-rrd-dev/jammy-security 1.7.2-3ubuntu6.2 amd64
+lua-rrd/jammy-security 1.7.2-3ubuntu6.2 amd64
 lua-say/jammy 1.3-1-5 all
 lua-sec-dev/jammy 1.0.2-1 amd64
 lua-sec/jammy 1.0.2-1 amd64
@@ -111993,7 +111993,7 @@ python3-rpy2/jammy 3.4.5-2 amd64
 python3-rpyc-doc/jammy 5.0.1-3 all
 python3-rpyc/jammy 5.0.1-3 all
 python3-rq/jammy 1.10.1-1 all
-python3-rrdtool/jammy 1.7.2-3ubuntu6 amd64
+python3-rrdtool/jammy-security 1.7.2-3ubuntu6.2 amd64
 python3-rsa/jammy 4.8-1 all
 python3-rshell/jammy 0.0.31-0ubuntu1 all
 python3-rstr/jammy 2.2.6-3 all
@@ -115380,11 +115380,11 @@ rpm2cpio/jammy 4.17.0+dfsg1-4build1 amd64
 rpm/jammy 4.17.0+dfsg1-4build1 amd64
 rpmlint/jammy 2.2.0+ds1-0.2 all
 rr/jammy-updates 5.5.0-1ubuntu0.1 amd64
-rrdcached/jammy 1.7.2-3ubuntu6 amd64
+rrdcached/jammy-security 1.7.2-3ubuntu6.2 amd64
 rrdcollect-dbg/jammy 0.2.10-2build1 amd64
 rrdcollect/jammy 0.2.10-2build1 amd64
-rrdtool-tcl/jammy 1.7.2-3ubuntu6 amd64
-rrdtool/jammy 1.7.2-3ubuntu6 amd64
+rrdtool-tcl/jammy-security 1.7.2-3ubuntu6.2 amd64
+rrdtool/jammy-security 1.7.2-3ubuntu6.2 amd64
 rrdweather/jammy 0.42-0ubuntu1 all
 rrep/jammy 1.3.6-2 amd64
 rrootage-data/jammy 0.23a-13 all
@@ -116607,7 +116607,7 @@ ruby-rqrcode-core/jammy 0.2.0-2 all
 ruby-rqrcode-rails3/jammy 0.1.7-3 all
 ruby-rqrcode/jammy 1.2.0-1 all
 ruby-rr/jammy 3.0.8-1 all
-ruby-rrd/jammy 1.7.2-3ubuntu6 amd64
+ruby-rrd/jammy-security 1.7.2-3ubuntu6.2 amd64
 ruby-rsec/jammy 0.4.2-1.1 all
 ruby-rspec-collection-matchers/jammy 1.2.0-2 all
 ruby-rspec-core/jammy 3.10.0c1e1m2s3-1 all
