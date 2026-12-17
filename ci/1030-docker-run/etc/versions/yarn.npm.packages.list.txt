@@ -3839,9 +3839,9 @@ yarn list v1.22.22
 │  └─ semver@6.3.2
 ├─ @swc/helpers@0.4.11
 │  └─ tslib@^2.4.0
-├─ @tanstack/react-virtual@3.15.2
-│  └─ @tanstack/virtual-core@3.22.0
-├─ @tanstack/virtual-core@3.22.0
+├─ @tanstack/react-virtual@3.15.3
+│  └─ @tanstack/virtual-core@3.22.1
+├─ @tanstack/virtual-core@3.22.1
 ├─ @tokenizer/token@0.3.0
 ├─ @tootallnate/once@1.1.2
 ├─ @types/babel__core@7.20.5

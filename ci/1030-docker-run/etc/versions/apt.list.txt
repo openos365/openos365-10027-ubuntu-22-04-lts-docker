@@ -9659,7 +9659,7 @@ gir1.2-gssdp-1.2/jammy 1.4.0.1-2build1 amd64
 gir1.2-gst-plugins-bad-1.0/jammy-updates,jammy-security 1.20.3-0ubuntu1.1 amd64
 gir1.2-gst-plugins-base-1.0/jammy-security 1.20.1-1ubuntu0.11 amd64
 gir1.2-gst-rtsp-server-1.0/jammy 1.20.1-1 amd64
-gir1.2-gstreamer-1.0/jammy-updates,jammy-security 1.20.3-0ubuntu1.2 amd64
+gir1.2-gstreamer-1.0/jammy-security 1.20.3-0ubuntu1.3 amd64
 gir1.2-gtd-1.0/jammy 3.28.1-6ubuntu1 amd64
 gir1.2-gtherm-0.0/jammy 0.0.3-1 amd64
 gir1.2-gtk-2.0/jammy-updates,jammy-security 2.24.33-2ubuntu2.1 amd64
@@ -13350,7 +13350,7 @@ gstreamer1.0-pulseaudio/jammy-updates,jammy-security 1.20.3-0ubuntu1.12 amd64
 gstreamer1.0-python3-plugin-loader/jammy 1.20.1-1 amd64
 gstreamer1.0-qt5/jammy-updates,jammy-security 1.20.3-0ubuntu1.12 amd64
 gstreamer1.0-rtsp/jammy 1.20.1-1 amd64
-gstreamer1.0-tools/jammy-updates,jammy-security 1.20.3-0ubuntu1.2 amd64
+gstreamer1.0-tools/jammy-security 1.20.3-0ubuntu1.3 amd64
 gstreamer1.0-vaapi/jammy-updates 1.20.1-1ubuntu1 amd64
 gstreamer1.0-wpe/jammy-updates,jammy-security 1.20.3-0ubuntu1.1 amd64
 gstreamer1.0-x/jammy-security 1.20.1-1ubuntu0.11 amd64
@@ -27588,8 +27588,8 @@ libgstreamer-plugins-base1.0-0/jammy-security 1.20.1-1ubuntu0.11 amd64
 libgstreamer-plugins-base1.0-dev/jammy-security 1.20.1-1ubuntu0.11 amd64
 libgstreamer-plugins-good1.0-0/jammy-updates,jammy-security 1.20.3-0ubuntu1.12 amd64
 libgstreamer-plugins-good1.0-dev/jammy-updates,jammy-security 1.20.3-0ubuntu1.12 amd64
-libgstreamer1.0-0/jammy-updates,jammy-security 1.20.3-0ubuntu1.2 amd64
-libgstreamer1.0-dev/jammy-updates,jammy-security 1.20.3-0ubuntu1.2 amd64
+libgstreamer1.0-0/jammy-security 1.20.3-0ubuntu1.3 amd64
+libgstreamer1.0-dev/jammy-security 1.20.3-0ubuntu1.3 amd64
 libgstreamerd-3-0/jammy 3.10.0-1ubuntu1 amd64
 libgstreamerd-3-dev/jammy 3.10.0-1ubuntu1 amd64
 libgstreamermm-1.0-1/jammy 1.10.0+dfsg-4 amd64
