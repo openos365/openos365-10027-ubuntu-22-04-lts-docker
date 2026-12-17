@@ -3885,7 +3885,7 @@ yarn list v1.22.22
 ├─ @types/lodash@4.17.28
 ├─ @types/minimatch@6.0.0
 │  ├─ balanced-match@4.0.4
-│  ├─ brace-expansion@5.1.5
+│  ├─ brace-expansion@5.1.6
 │  │  └─ balanced-match@^4.0.2
 │  ├─ minimatch@*
 │  └─ minimatch@11.0.13
