@@ -4627,6 +4627,7 @@ disulfinder/jammy 1.2.11-12 amd64
 dita-ot-doc/jammy 1.5.3+dfsg-1 all
 dita-ot/jammy 1.5.3+dfsg-1 all
 ditaa/jammy 0.10+ds1-1.2 all
+dive/now 0.13.1 amd64 [installed,local]
 divxcomp/jammy 0.1-9.1 all
 divxenc/jammy 1.6.4-0ubuntu1 all
 dizzy/jammy 0.3-3.1 all
@@ -40417,8 +40418,8 @@ libtakari-polyglot-maven-java/jammy 0.4.6-1 all
 libtaktuk-1-dev/jammy 3.7.7-2 amd64
 libtaktuk-perl/jammy 3.7.7-2 all
 libtaktuk3/jammy 3.7.7-2 amd64
-libtalloc-dev/jammy 2.3.3-2build1 amd64
-libtalloc2/jammy 2.3.3-2build1 amd64
+libtalloc-dev/jammy-security 2.3.3-2ubuntu0.1 amd64
+libtalloc2/jammy-security 2.3.3-2ubuntu0.1 amd64
 libtamuanova-0.2/jammy 0.2-5build1 amd64
 libtamuanova-dev/jammy 0.2-5build1 amd64
 libtangence-perl/jammy 0.28-1 all
@@ -112399,8 +112400,8 @@ python3-tabulate/jammy 0.8.9-0ubuntu1 all
 python3-tackerclient/jammy 1.10.0-0ubuntu1 all
 python3-taglib/jammy 0.3.6+dfsg-2build16 amd64
 python3-tagpy/jammy 2013.1-7build7 amd64
-python3-talloc-dev/jammy 2.3.3-2build1 amd64
-python3-talloc/jammy 2.3.3-2build1 amd64
+python3-talloc-dev/jammy-security 2.3.3-2ubuntu0.1 amd64
+python3-talloc/jammy-security 2.3.3-2ubuntu0.1 amd64
 python3-tango/jammy 9.3.3-1build1 amd64
 python3-tap/jammy 3.1-1 all
 python3-taskflow/jammy 4.6.4-0ubuntu1 all

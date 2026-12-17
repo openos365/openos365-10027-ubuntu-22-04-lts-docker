@@ -1235,7 +1235,7 @@ yarn list v1.22.22
 │     ├─ ansi-styles@^6.1.0
 │     ├─ string-width@^5.0.1
 │     └─ strip-ansi@^7.0.1
-├─ @isaacs/nonrecursive-glob-match@1.1.0
+├─ @isaacs/nonrecursive-glob-match@1.1.4
 ├─ @jest/console@24.9.0
 │  ├─ @jest/source-map@^24.9.0
 │  ├─ chalk@^2.0.1
@@ -3888,8 +3888,8 @@ yarn list v1.22.22
 │  ├─ brace-expansion@5.1.6
 │  │  └─ balanced-match@^4.0.2
 │  ├─ minimatch@*
-│  └─ minimatch@11.0.13
-│     ├─ @isaacs/nonrecursive-glob-match@^1.1.0
+│  └─ minimatch@11.0.15
+│     ├─ @isaacs/nonrecursive-glob-match@^1.1.4
 │     └─ brace-expansion@^5.0.12
 ├─ @types/ms@2.1.0
 ├─ @types/node@26.6.12
@@ -9138,8 +9138,8 @@ yarn list v1.22.22
 ├─ postgres-date@1.0.7
 ├─ postgres-interval@1.2.0
 │  └─ xtend@^4.0.0
-├─ posthog-js@1.465.2
-│  ├─ @posthog/browser-common@^0.16.11
+├─ posthog-js@1.466.1
+│  ├─ @posthog/browser-common@^0.16.12
 │  ├─ @posthog/core@^1.73.7
 │  ├─ @posthog/types@^1.430.1
 │  ├─ core-js@^3.49.0
