@@ -1415,15 +1415,15 @@ yarn list v1.22.22
 ├─ @panva/hkdf@1.2.1
 ├─ @pkgjs/parseargs@0.11.0
 ├─ @popperjs/core@2.11.8
-├─ @posthog/browser-common@0.16.9
+├─ @posthog/browser-common@0.16.10
 │  ├─ @posthog/core@^1.73.6
-│  ├─ @posthog/types@^1.429.3
+│  ├─ @posthog/types@^1.430.0
 │  ├─ dompurify@^3.5.0
 │  ├─ fflate@^0.4.8
 │  └─ preact@^10.29.3
 ├─ @posthog/core@1.73.6
 │  └─ @posthog/types@^1.429.2
-├─ @posthog/types@1.429.3
+├─ @posthog/types@1.430.0
 ├─ @qixian.cs/path-to-regexp@6.1.0
 ├─ @rc-component/portal@1.1.2
 │  ├─ @babel/runtime@^7.18.0
@@ -9138,10 +9138,10 @@ yarn list v1.22.22
 ├─ postgres-date@1.0.7
 ├─ postgres-interval@1.2.0
 │  └─ xtend@^4.0.0
-├─ posthog-js@1.464.2
-│  ├─ @posthog/browser-common@^0.16.9
+├─ posthog-js@1.465.0
+│  ├─ @posthog/browser-common@^0.16.10
 │  ├─ @posthog/core@^1.73.6
-│  ├─ @posthog/types@^1.429.3
+│  ├─ @posthog/types@^1.430.0
 │  ├─ core-js@^3.49.0
 │  ├─ core-js@3.51.0
 │  ├─ dompurify@^3.5.0
