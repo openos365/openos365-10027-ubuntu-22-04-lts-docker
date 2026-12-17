@@ -108359,7 +108359,7 @@ python-kajiki-doc/jammy 0.8.3-1 all
 python-karborclient-doc/jammy 2.1.0-2 all
 python-keystoneauth1-doc/jammy 4.4.0-0ubuntu1 all
 python-keystoneclient-doc/jammy 1:4.4.0-0ubuntu1 all
-python-keystonemiddleware-doc/jammy-updates 9.4.0-0ubuntu1.1 all
+python-keystonemiddleware-doc/jammy-security 9.4.0-0ubuntu1.2 all
 python-kitchen-doc/jammy 1.2.6-2 all
 python-kivy-examples/jammy 1.11.0-2build4 all
 python-kombu-doc/jammy 5.2.3-1 all
@@ -110472,7 +110472,7 @@ python3-keyrings.alt/jammy 4.1.0-1 all
 python3-keystone/jammy-updates,jammy-security 2:21.0.1-0ubuntu2.6 all
 python3-keystoneauth1/jammy 4.4.0-0ubuntu1 all
 python3-keystoneclient/jammy 1:4.4.0-0ubuntu1 all
-python3-keystonemiddleware/jammy-updates 9.4.0-0ubuntu1.1 all
+python3-keystonemiddleware/jammy-security 9.4.0-0ubuntu1.2 all
 python3-keyutils/jammy 0.6-2build6 amd64
 python3-kineticstools/jammy 0.6.1+git20210811.276ca9c+dfsg-1build1 amd64
 python3-kitchen/jammy 1.2.6-2 all
