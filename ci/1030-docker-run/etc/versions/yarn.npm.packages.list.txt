@@ -4296,7 +4296,9 @@ yarn list v1.22.22
 │  └─ semver@6.3.2
 ├─ babel-plugin-polyfill-corejs3@0.13.0
 │  ├─ @babel/helper-define-polyfill-provider@^0.6.5
-│  └─ core-js-compat@^3.43.0
+│  ├─ core-js-compat@^3.43.0
+│  └─ core-js-compat@3.52.0
+│     └─ browserslist@^4.29.6
 ├─ babel-plugin-polyfill-regenerator@0.6.8
 │  └─ @babel/helper-define-polyfill-provider@^0.6.8
 ├─ babel-plugin-syntax-jsx@6.18.0
@@ -8869,7 +8871,7 @@ yarn list v1.22.22
 │  ├─ @posthog/core@^1.74.0
 │  ├─ @posthog/types@^1.430.2
 │  ├─ core-js@^3.49.0
-│  ├─ core-js@3.51.0
+│  ├─ core-js@3.52.0
 │  ├─ dompurify@^3.5.0
 │  ├─ fflate@^0.4.8
 │  ├─ preact@^10.29.3
