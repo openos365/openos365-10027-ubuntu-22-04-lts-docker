@@ -4296,9 +4296,7 @@ yarn list v1.22.22
 │  └─ semver@6.3.2
 ├─ babel-plugin-polyfill-corejs3@0.13.0
 │  ├─ @babel/helper-define-polyfill-provider@^0.6.5
-│  ├─ core-js-compat@^3.43.0
-│  └─ core-js-compat@3.52.0
-│     └─ browserslist@^4.29.6
+│  └─ core-js-compat@^3.43.0
 ├─ babel-plugin-polyfill-regenerator@0.6.8
 │  └─ @babel/helper-define-polyfill-provider@^0.6.8
 ├─ babel-plugin-syntax-jsx@6.18.0
@@ -4993,8 +4991,8 @@ yarn list v1.22.22
 ├─ copy-descriptor@0.1.1
 ├─ copy-to-clipboard@3.3.3
 │  └─ toggle-selection@^1.0.6
-├─ core-js-compat@3.51.0
-│  └─ browserslist@^4.29.3
+├─ core-js-compat@3.52.0
+│  └─ browserslist@^4.29.6
 ├─ core-js@2.6.12
 ├─ core-util-is@1.0.3
 ├─ cors@2.8.5
@@ -9263,7 +9261,7 @@ yarn list v1.22.22
 │  └─ rc-util@^5.36.0
 ├─ react-app-polyfill@1.0.6
 │  ├─ core-js@^3.5.0
-│  ├─ core-js@3.51.0
+│  ├─ core-js@3.52.0
 │  ├─ object-assign@^4.1.1
 │  ├─ promise@^8.0.3
 │  ├─ promise@8.3.0
