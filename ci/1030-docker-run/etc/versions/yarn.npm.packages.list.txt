@@ -1422,7 +1422,7 @@ yarn list v1.22.22
 │  ├─ dompurify@^3.5.0
 │  ├─ fflate@^0.4.8
 │  └─ preact@^10.29.3
-├─ @posthog/core@1.74.0
+├─ @posthog/core@1.74.1
 │  └─ @posthog/types@^1.430.2
 ├─ @posthog/types@1.430.2
 ├─ @qixian.cs/path-to-regexp@6.1.0
@@ -3807,7 +3807,7 @@ yarn list v1.22.22
 │  ├─ brace-expansion@5.1.6
 │  │  └─ balanced-match@^4.0.2
 │  ├─ minimatch@*
-│  └─ minimatch@11.0.19
+│  └─ minimatch@11.0.20
 │     ├─ @isaacs/nonrecursive-glob-match@^1.1.8
 │     └─ brace-expansion@^5.0.12
 ├─ @types/ms@2.1.0
@@ -8864,9 +8864,9 @@ yarn list v1.22.22
 │  ├─ picocolors@^0.2.1
 │  ├─ picocolors@0.2.1
 │  └─ source-map@^0.6.1
-├─ posthog-js@1.467.2
+├─ posthog-js@1.467.3
 │  ├─ @posthog/browser-common@^0.16.15
-│  ├─ @posthog/core@^1.74.0
+│  ├─ @posthog/core@^1.74.1
 │  ├─ @posthog/types@^1.430.2
 │  ├─ core-js@^3.49.0
 │  ├─ core-js@3.52.0
