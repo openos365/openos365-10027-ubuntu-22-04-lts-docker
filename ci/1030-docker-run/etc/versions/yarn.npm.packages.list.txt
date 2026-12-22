@@ -2871,7 +2871,7 @@ yarn list v1.22.22
 │  ├─ amis-formula@~6.3.0
 │  ├─ app-root-path@^2.2.1
 │  ├─ axios@^1.13.2
-│  ├─ axios@1.22.0
+│  ├─ axios@1.23.0
 │  │  ├─ follow-redirects@^1.16.2
 │  │  ├─ form-data@^4.0.6
 │  │  └─ https-proxy-agent@^5.0.1
@@ -3033,7 +3033,7 @@ yarn list v1.22.22
 │  └─ react@^16.13.1
 ├─ @steedos/plugin-qywx@2.5.52
 │  ├─ axios@^1.6.7
-│  ├─ axios@1.22.0
+│  ├─ axios@1.23.0
 │  │  ├─ follow-redirects@^1.16.2
 │  │  ├─ form-data@^4.0.6
 │  │  └─ https-proxy-agent@^5.0.1
@@ -8864,7 +8864,7 @@ yarn list v1.22.22
 │  ├─ picocolors@^0.2.1
 │  ├─ picocolors@0.2.1
 │  └─ source-map@^0.6.1
-├─ posthog-js@1.467.3
+├─ posthog-js@1.467.5
 │  ├─ @posthog/browser-common@^0.16.15
 │  ├─ @posthog/core@^1.74.1
 │  ├─ @posthog/types@^1.430.2
@@ -10939,7 +10939,7 @@ yarn list v1.22.22
 │  ├─ has-bigints@^1.0.2
 │  ├─ has-symbols@^1.1.0
 │  └─ which-boxed-primitive@^1.1.1
-├─ underscore@1.13.8
+├─ underscore@1.13.9
 ├─ undici-types@8.9.0
 ├─ unicode-canonical-property-names-ecmascript@2.0.1
 ├─ unicode-match-property-ecmascript@2.0.0
