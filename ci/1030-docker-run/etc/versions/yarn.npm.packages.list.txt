@@ -1416,13 +1416,13 @@ yarn list v1.22.22
 ├─ @panva/hkdf@1.2.1
 ├─ @pkgjs/parseargs@0.11.0
 ├─ @popperjs/core@2.11.8
-├─ @posthog/browser-common@0.16.15
-│  ├─ @posthog/core@^1.74.0
+├─ @posthog/browser-common@0.16.16
+│  ├─ @posthog/core@^1.74.2
 │  ├─ @posthog/types@^1.430.2
 │  ├─ dompurify@^3.5.0
 │  ├─ fflate@^0.4.8
 │  └─ preact@^10.29.3
-├─ @posthog/core@1.74.1
+├─ @posthog/core@1.74.2
 │  └─ @posthog/types@^1.430.2
 ├─ @posthog/types@1.430.2
 ├─ @qixian.cs/path-to-regexp@6.1.0
@@ -8864,9 +8864,9 @@ yarn list v1.22.22
 │  ├─ picocolors@^0.2.1
 │  ├─ picocolors@0.2.1
 │  └─ source-map@^0.6.1
-├─ posthog-js@1.467.5
-│  ├─ @posthog/browser-common@^0.16.15
-│  ├─ @posthog/core@^1.74.1
+├─ posthog-js@1.467.6
+│  ├─ @posthog/browser-common@^0.16.16
+│  ├─ @posthog/core@^1.74.2
 │  ├─ @posthog/types@^1.430.2
 │  ├─ core-js@^3.49.0
 │  ├─ core-js@3.52.0
