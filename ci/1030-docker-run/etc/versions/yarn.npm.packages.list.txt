@@ -10981,7 +10981,7 @@ yarn list v1.22.22
 │  ├─ readable-stream@~2.3.6
 │  └─ setimmediate@~1.0.4
 ├─ upath@1.2.0
-├─ update-browserslist-db@1.4.0
+├─ update-browserslist-db@1.4.1
 │  ├─ escalade@^3.2.0
 │  └─ picocolors@^1.1.1
 ├─ upper-case@1.1.3
