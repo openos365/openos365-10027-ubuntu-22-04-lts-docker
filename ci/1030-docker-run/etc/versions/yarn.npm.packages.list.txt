@@ -8864,7 +8864,7 @@ yarn list v1.22.22
 │  ├─ picocolors@^0.2.1
 │  ├─ picocolors@0.2.1
 │  └─ source-map@^0.6.1
-├─ posthog-js@1.467.10
+├─ posthog-js@1.467.12
 │  ├─ @posthog/browser-common@^0.16.18
 │  ├─ @posthog/core@^1.74.4
 │  ├─ @posthog/types@^1.430.2
