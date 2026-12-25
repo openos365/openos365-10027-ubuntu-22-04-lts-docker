@@ -1236,7 +1236,7 @@ yarn list v1.22.22
 │     ├─ ansi-styles@^6.1.0
 │     ├─ string-width@^5.0.1
 │     └─ strip-ansi@^7.0.1
-├─ @isaacs/nonrecursive-glob-match@1.1.10
+├─ @isaacs/nonrecursive-glob-match@1.1.11
 ├─ @jest/console@24.9.0
 │  ├─ @jest/source-map@^24.9.0
 │  ├─ chalk@^2.0.1
@@ -3807,8 +3807,8 @@ yarn list v1.22.22
 │  ├─ brace-expansion@5.1.6
 │  │  └─ balanced-match@^4.0.2
 │  ├─ minimatch@*
-│  └─ minimatch@11.0.22
-│     ├─ @isaacs/nonrecursive-glob-match@^1.1.10
+│  └─ minimatch@11.0.23
+│     ├─ @isaacs/nonrecursive-glob-match@^1.1.11
 │     └─ brace-expansion@^5.1.6
 ├─ @types/ms@2.1.0
 ├─ @types/node@26.6.12
@@ -3954,7 +3954,7 @@ yarn list v1.22.22
 │  └─ debug@4
 ├─ ajv-errors@1.0.1
 ├─ ajv-keywords@3.5.2
-├─ ajv@6.15.0
+├─ ajv@6.15.1
 │  ├─ fast-deep-equal@^3.1.1
 │  ├─ fast-json-stable-stringify@^2.0.0
 │  ├─ json-schema-traverse@^0.4.1
@@ -5428,7 +5428,7 @@ yarn list v1.22.22
 ├─ ee-first@1.1.1
 ├─ ejs@3.1.10
 │  └─ jake@^10.8.5
-├─ electron-to-chromium@1.5.514
+├─ electron-to-chromium@1.5.515
 ├─ elliptic@6.6.1
 │  ├─ bn.js@^4.11.9
 │  ├─ brorand@^1.1.0
