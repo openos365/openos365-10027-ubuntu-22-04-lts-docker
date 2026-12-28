@@ -1416,13 +1416,13 @@ yarn list v1.22.22
 ├─ @panva/hkdf@1.2.1
 ├─ @pkgjs/parseargs@0.11.0
 ├─ @popperjs/core@2.11.8
-├─ @posthog/browser-common@0.16.19
-│  ├─ @posthog/core@^1.74.5
+├─ @posthog/browser-common@0.16.20
+│  ├─ @posthog/core@^1.74.6
 │  ├─ @posthog/types@^1.430.2
 │  ├─ dompurify@^3.5.0
 │  ├─ fflate@^0.4.8
 │  └─ preact@^10.29.3
-├─ @posthog/core@1.74.5
+├─ @posthog/core@1.74.6
 │  └─ @posthog/types@^1.430.2
 ├─ @posthog/types@1.430.2
 ├─ @qixian.cs/path-to-regexp@6.1.0
@@ -2195,7 +2195,7 @@ yarn list v1.22.22
 │  │  ├─ parseurl@^1.3.3
 │  │  └─ statuses@^2.0.1
 │  ├─ fresh@2.0.0
-│  ├─ iconv-lite@0.7.3
+│  ├─ iconv-lite@0.7.4
 │  │  └─ safer-buffer@>= 2.1.2 < 3.0.0
 │  ├─ ismobilejs@^1.1.1
 │  ├─ js-yaml@^3.14.2
@@ -2320,7 +2320,7 @@ yarn list v1.22.22
 │  │  ├─ parseurl@^1.3.3
 │  │  └─ statuses@^2.0.1
 │  ├─ fresh@2.0.0
-│  ├─ iconv-lite@0.7.3
+│  ├─ iconv-lite@0.7.4
 │  │  └─ safer-buffer@>= 2.1.2 < 3.0.0
 │  ├─ ismobilejs@^1.1.1
 │  ├─ jsonwebtoken@^9.0.3
@@ -2933,7 +2933,7 @@ yarn list v1.22.22
 │  ├─ fresh@2.0.0
 │  ├─ graphql-parse-resolve-info@^4.12.3
 │  ├─ graphql@^15.8.0
-│  ├─ iconv-lite@0.7.3
+│  ├─ iconv-lite@0.7.4
 │  │  └─ safer-buffer@>= 2.1.2 < 3.0.0
 │  ├─ json-schema-traverse@1.0.0
 │  ├─ jsonwebtoken@^9.0.3
@@ -3130,7 +3130,7 @@ yarn list v1.22.22
 │  │  ├─ parseurl@^1.3.3
 │  │  └─ statuses@^2.0.1
 │  ├─ fresh@2.0.0
-│  ├─ iconv-lite@0.7.3
+│  ├─ iconv-lite@0.7.4
 │  │  └─ safer-buffer@>= 2.1.2 < 3.0.0
 │  ├─ media-typer@1.1.1
 │  ├─ merge-descriptors@2.0.0
@@ -3309,7 +3309,7 @@ yarn list v1.22.22
 │  │  ├─ parseurl@^1.3.3
 │  │  └─ statuses@^2.0.1
 │  ├─ fresh@2.0.0
-│  ├─ iconv-lite@0.7.3
+│  ├─ iconv-lite@0.7.4
 │  │  └─ safer-buffer@>= 2.1.2 < 3.0.0
 │  ├─ jsonwebtoken@^9.0.3
 │  ├─ media-typer@1.1.1
@@ -3537,7 +3537,7 @@ yarn list v1.22.22
 │  │  ├─ parseurl@^1.3.3
 │  │  └─ statuses@^2.0.1
 │  ├─ fresh@2.0.0
-│  ├─ iconv-lite@0.7.3
+│  ├─ iconv-lite@0.7.4
 │  │  └─ safer-buffer@>= 2.1.2 < 3.0.0
 │  ├─ media-typer@1.1.1
 │  ├─ merge-descriptors@2.0.0
@@ -3758,9 +3758,9 @@ yarn list v1.22.22
 │  └─ semver@6.3.2
 ├─ @swc/helpers@0.4.11
 │  └─ tslib@^2.4.0
-├─ @tanstack/react-virtual@3.15.4
-│  └─ @tanstack/virtual-core@3.22.2
-├─ @tanstack/virtual-core@3.22.2
+├─ @tanstack/react-virtual@3.15.5
+│  └─ @tanstack/virtual-core@3.22.3
+├─ @tanstack/virtual-core@3.22.3
 ├─ @tokenizer/token@0.3.0
 ├─ @tootallnate/once@1.1.2
 ├─ @types/babel__core@7.20.5
@@ -3807,7 +3807,7 @@ yarn list v1.22.22
 │  ├─ brace-expansion@5.1.6
 │  │  └─ balanced-match@^4.0.2
 │  ├─ minimatch@*
-│  └─ minimatch@11.0.28
+│  └─ minimatch@11.0.29
 │     ├─ @isaacs/nonrecursive-glob-match@^1.1.13
 │     └─ brace-expansion@^5.1.6
 ├─ @types/ms@2.1.0
@@ -4152,6 +4152,7 @@ yarn list v1.22.22
 ├─ astral-regex@1.0.0
 ├─ async-each@1.0.6
 ├─ async-function@1.0.0
+├─ async-generator-function@1.0.0
 ├─ async-limiter@1.0.1
 ├─ async-validator@4.2.5
 ├─ async@2.6.4
@@ -6116,16 +6117,19 @@ yarn list v1.22.22
 │     └─ object-assign@^4.0.1
 ├─ gensync@1.0.0-beta.2
 ├─ get-caller-file@1.0.3
-├─ get-intrinsic@1.3.0
+├─ get-intrinsic@1.3.2
+│  ├─ async-function@^1.0.0
+│  ├─ async-generator-function@^1.0.0
 │  ├─ call-bind-apply-helpers@^1.0.2
 │  ├─ es-define-property@^1.0.1
 │  ├─ es-errors@^1.3.0
-│  ├─ es-object-atoms@^1.1.1
+│  ├─ es-object-atoms@^1.1.2
 │  ├─ function-bind@^1.1.2
+│  ├─ generator-function@^2.0.1
 │  ├─ get-proto@^1.0.1
 │  ├─ gopd@^1.2.0
 │  ├─ has-symbols@^1.1.0
-│  ├─ hasown@^2.0.2
+│  ├─ hasown@^2.0.4
 │  └─ math-intrinsics@^1.1.0
 ├─ get-nonce@1.0.1
 ├─ get-own-enumerable-property-symbols@3.0.2
@@ -6378,7 +6382,7 @@ yarn list v1.22.22
 ├─ i18next-sprintf-postprocessor@0.2.2
 ├─ i18next@19.9.2
 │  └─ @babel/runtime@^7.12.0
-├─ iconv-lite@0.4.24
+├─ iconv-lite@0.4.25
 │  └─ safer-buffer@>= 2.1.2 < 3
 ├─ icss-replace-symbols@1.1.0
 ├─ icss-utils@3.0.1
@@ -8864,9 +8868,9 @@ yarn list v1.22.22
 │  ├─ picocolors@^0.2.1
 │  ├─ picocolors@0.2.1
 │  └─ source-map@^0.6.1
-├─ posthog-js@1.467.13
-│  ├─ @posthog/browser-common@^0.16.19
-│  ├─ @posthog/core@^1.74.5
+├─ posthog-js@1.467.14
+│  ├─ @posthog/browser-common@^0.16.20
+│  ├─ @posthog/core@^1.74.6
 │  ├─ @posthog/types@^1.430.2
 │  ├─ core-js@^3.49.0
 │  ├─ core-js@3.52.0
@@ -9351,7 +9355,7 @@ yarn list v1.22.22
 ├─ react-devtools-core@3.6.3
 │  ├─ safe-buffer@5.1.2
 │  ├─ shell-quote@^1.6.1
-│  ├─ shell-quote@1.12.0
+│  ├─ shell-quote@1.12.1
 │  ├─ ultron@1.1.1
 │  ├─ ws@^3.3.1
 │  └─ ws@3.3.3
@@ -10590,7 +10594,7 @@ yarn list v1.22.22
 ├─ swr@1.3.0
 ├─ symbol-observable@1.2.0
 ├─ symbol-tree@3.2.4
-├─ systeminformation@5.33.43
+├─ systeminformation@5.33.44
 ├─ systemjs@6.15.1
 ├─ table@5.4.6
 │  ├─ ajv@^6.10.2
@@ -11264,7 +11268,9 @@ yarn list v1.22.22
 ├─ websocket-extensions@0.3.0
 ├─ wechat-crypto@0.0.2
 ├─ whatwg-encoding@1.0.5
+│  ├─ iconv-lite@0.4.24
 │  └─ iconv-lite@0.4.24
+│     └─ safer-buffer@>= 2.1.2 < 3
 ├─ whatwg-fetch@3.6.20
 ├─ whatwg-mimetype@2.3.0
 ├─ whatwg-url@7.1.0
