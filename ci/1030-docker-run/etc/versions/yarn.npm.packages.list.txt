@@ -2935,7 +2935,7 @@ yarn list v1.22.22
 │  ├─ graphql@^15.8.0
 │  ├─ iconv-lite@0.7.4
 │  │  └─ safer-buffer@>= 2.1.2 < 3.0.0
-│  ├─ json-schema-traverse@1.0.0
+│  ├─ json-schema-traverse@1.1.0
 │  ├─ jsonwebtoken@^9.0.3
 │  ├─ lodash@^4.17.21
 │  ├─ media-typer@1.1.1
@@ -3807,7 +3807,7 @@ yarn list v1.22.22
 │  ├─ brace-expansion@5.1.6
 │  │  └─ balanced-match@^4.0.2
 │  ├─ minimatch@*
-│  └─ minimatch@11.0.30
+│  └─ minimatch@11.0.31
 │     ├─ @isaacs/nonrecursive-glob-match@^1.1.14
 │     └─ brace-expansion@^5.1.6
 ├─ @types/ms@2.1.0
@@ -6375,7 +6375,7 @@ yarn list v1.22.22
 │  └─ sshpk@^1.7.0
 ├─ http@0.0.0
 ├─ https-browserify@1.0.0
-├─ https-proxy-agent@5.0.1
+├─ https-proxy-agent@5.0.2
 │  ├─ agent-base@6
 │  └─ debug@4
 ├─ hyphenate-style-name@1.1.0
@@ -8868,7 +8868,7 @@ yarn list v1.22.22
 │  ├─ picocolors@^0.2.1
 │  ├─ picocolors@0.2.1
 │  └─ source-map@^0.6.1
-├─ posthog-js@1.467.14
+├─ posthog-js@1.467.15
 │  ├─ @posthog/browser-common@^0.16.20
 │  ├─ @posthog/core@^1.74.6
 │  ├─ @posthog/types@^1.430.2
