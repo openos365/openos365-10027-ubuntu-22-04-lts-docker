@@ -20116,7 +20116,7 @@ libcrmcommon34/jammy-updates 2.1.2-1ubuntu3.1 amd64
 libcrmservice28/jammy-updates 2.1.2-1ubuntu3.1 amd64
 libcrossguid-dev/jammy 0.0+git200150803-4build1 amd64
 libcrossguid0/jammy 0.0+git200150803-4build1 amd64
-libcry-ocaml-dev/jammy 0.6.5-1build3 amd64
+libcry-ocaml-dev/jammy-updates,jammy-security 0.6.5-1ubuntu0.1 amd64
 libcrypt-bcrypt-perl/jammy 0.007-1build1 amd64
 libcrypt-blowfish-perl/jammy 2.14-1build8 amd64
 libcrypt-cast5-perl/jammy 0.05-2build4 amd64
@@ -100254,8 +100254,8 @@ linuxvnc/jammy 0.9.10-2build1 amd64
 lios/jammy 2.7.2-2 all
 liquidctl/jammy 1.5.1-1 amd64
 liquidprompt/jammy 1.11-3ubuntu1 all
-liquidsoap-mode/jammy 2.0.2-1build2 all
-liquidsoap/jammy 2.0.2-1build2 amd64
+liquidsoap-mode/jammy-updates,jammy-security 2.0.2-1ubuntu0.1 all
+liquidsoap/jammy-updates,jammy-security 2.0.2-1ubuntu0.1 amd64
 liquidwar-data/jammy 5.6.5-2 all
 liquidwar-server/jammy 5.6.5-2 amd64
 liquidwar/jammy 5.6.5-2 amd64
