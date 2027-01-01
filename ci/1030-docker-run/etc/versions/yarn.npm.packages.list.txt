@@ -3807,8 +3807,8 @@ yarn list v1.22.22
 │  ├─ brace-expansion@5.1.6
 │  │  └─ balanced-match@^4.0.2
 │  ├─ minimatch@*
-│  └─ minimatch@11.0.31
-│     ├─ @isaacs/nonrecursive-glob-match@^1.1.14
+│  └─ minimatch@11.0.33
+│     ├─ @isaacs/nonrecursive-glob-match@^1.1.15
 │     └─ brace-expansion@^5.1.6
 ├─ @types/ms@2.1.0
 ├─ @types/node@26.6.12
@@ -5429,7 +5429,7 @@ yarn list v1.22.22
 ├─ ee-first@1.1.1
 ├─ ejs@3.1.10
 │  └─ jake@^10.8.5
-├─ electron-to-chromium@1.5.517
+├─ electron-to-chromium@1.5.518
 ├─ elliptic@6.6.1
 │  ├─ bn.js@^4.11.9
 │  ├─ brorand@^1.1.0
@@ -5905,6 +5905,7 @@ yarn list v1.22.22
 │  └─ micromatch@^3.1.10
 ├─ fast-json-stable-stringify@2.1.0
 ├─ fast-levenshtein@2.0.6
+├─ fast-sha256@1.3.0
 ├─ fast-shallow-equal@1.0.0
 ├─ fast-uri@3.1.9
 ├─ fastest-stable-stringify@2.0.2
@@ -8868,13 +8869,14 @@ yarn list v1.22.22
 │  ├─ picocolors@^0.2.1
 │  ├─ picocolors@0.2.1
 │  └─ source-map@^0.6.1
-├─ posthog-js@1.468.1
+├─ posthog-js@1.469.0
 │  ├─ @posthog/browser-common@^0.17.1
 │  ├─ @posthog/core@^1.75.0
 │  ├─ @posthog/types@^1.430.3
 │  ├─ core-js@^3.49.0
 │  ├─ core-js@3.52.0
 │  ├─ dompurify@^3.5.0
+│  ├─ fast-sha256@^1.3.0
 │  ├─ fflate@^0.4.8
 │  ├─ preact@^10.29.3
 │  ├─ web-vitals-soft-navs@npm:web-vitals@6.2.1
